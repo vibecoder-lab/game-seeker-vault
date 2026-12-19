@@ -107078,3 +107078,928 @@
 {"timestamp": "2026-12-18T22:14:04+00:00", "app_id": "2448570", "name": "Road Rash™", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
 {"timestamp": "2026-12-18T22:14:05+00:00", "app_id": "2661110", "name": "Kibble Rescue", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
 {"timestamp": "2026-12-18T22:14:07+00:00", "app_id": "3066890", "name": "Crusader: No Remorse™", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:01+00:00", "app_id": "1349160", "name": "Seal Arcade", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:03+00:00", "app_id": "1378880", "name": "Eclipse Online", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:05+00:00", "app_id": "1447890", "name": "GYRUXR", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:06+00:00", "app_id": "1851700", "name": "SUPERHOTLINE: Hardcore", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:08+00:00", "app_id": "1910120", "name": "Slimewright", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:09+00:00", "app_id": "2129740", "name": "Animal Party", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:10+00:00", "app_id": "2181030", "name": "Streamer Does Not Know", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:12+00:00", "app_id": "2295160", "name": "VStreamer Live", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:13+00:00", "app_id": "2325890", "name": "Sufferance", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:15+00:00", "app_id": "2528200", "name": "Shell Clash", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:17+00:00", "app_id": "2660890", "name": "Hero Autobattler", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:18+00:00", "app_id": "2984720", "name": "CQB", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:19+00:00", "app_id": "2993560", "name": "Catpanion", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:21+00:00", "app_id": "2998570", "name": "Oops & Hoops", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:22+00:00", "app_id": "3424510", "name": "ECHO BAIT", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:24+00:00", "app_id": "3568890", "name": "Primal Nexus", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:25+00:00", "app_id": "3715990", "name": "Andy's 8-Ball Pool", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:27+00:00", "app_id": "3719910", "name": "Hentai Shooter 3D: HD Collection", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:28+00:00", "app_id": "3981770", "name": "Wall to Wall", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:30+00:00", "app_id": "4190100", "name": "Echoes of the Buried", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:32+00:00", "app_id": "4239210", "name": "Re;Ality", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:33+00:00", "app_id": "4365000", "name": "Luvia", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:35+00:00", "app_id": "4455060", "name": "Death Automation", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:37+00:00", "app_id": "4480250", "name": "Everything My Witch Did Went Wrong", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:38+00:00", "app_id": "4480660", "name": "Absolute Banker", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:40+00:00", "app_id": "4482200", "name": "Rally to Riches", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:41+00:00", "app_id": "4501070", "name": "Noxgate", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:43+00:00", "app_id": "4544090", "name": "Delete It!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:44+00:00", "app_id": "4565130", "name": "Bit & Qubit", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:45+00:00", "app_id": "4616470", "name": "Otherworld Salvage", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:58:53+00:00", "app_id": "4655430", "name": "Roots of Wrath", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:01+00:00", "app_id": "4675500", "name": "Department of Hydronautics", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:03+00:00", "app_id": "4686370", "name": "SealWatch", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:05+00:00", "app_id": "4841980", "name": "That Letter", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:06+00:00", "app_id": "4902160", "name": "Kart Shop Simulator", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:07+00:00", "app_id": "4927110", "name": "RPGChain", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:09+00:00", "app_id": "4939040", "name": "Inheriweed", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:10+00:00", "app_id": "4970520", "name": "Trust Issues", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:12+00:00", "app_id": "4986790", "name": "ENUM: Obedience Ended", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:14+00:00", "app_id": "5027280", "name": "stroker: the game", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:15+00:00", "app_id": "5083890", "name": "CrowdControl", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:17+00:00", "app_id": "5111920", "name": "Community Service!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:18+00:00", "app_id": "5126260", "name": "everyone.", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:20+00:00", "app_id": "5131520", "name": "Oneiric Vessel", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:22+00:00", "app_id": "5162120", "name": "リレットパレット", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:23+00:00", "app_id": "5168050", "name": "星际回收小队:飞碟探险", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:25+00:00", "app_id": "5176990", "name": "NullStone Online", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:26+00:00", "app_id": "5226050", "name": "Paws & Crumbs", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:28+00:00", "app_id": "5228750", "name": "Unaccounted", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:29+00:00", "app_id": "5233380", "name": "BEAR CAGE", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:31+00:00", "app_id": "5246490", "name": "桌上春秋", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:32+00:00", "app_id": "5265480", "name": "Loopwright", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:34+00:00", "app_id": "5274740", "name": "Late", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:36+00:00", "app_id": "5278810", "name": "Gods are dead", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:37+00:00", "app_id": "5292400", "name": "纸牌骑士", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:38+00:00", "app_id": "5292690", "name": "Tough It Out!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:40+00:00", "app_id": "5331670", "name": "PERSPECTRUM", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:41+00:00", "app_id": "5340510", "name": "Scavengers of War: Survive. Upgrade. Destroy", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:43+00:00", "app_id": "5341890", "name": "Unravel the Planet", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:44+00:00", "app_id": "5346810", "name": "Other Side Services: Clean & Tidy", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:46+00:00", "app_id": "5348030", "name": "Muckgate", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T20:59:54+00:00", "app_id": "5356240", "name": "Overblown", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:02+00:00", "app_id": "5364710", "name": "Humanation: The Earth", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:03+00:00", "app_id": "5377560", "name": "HALCYONIC ARMS", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:05+00:00", "app_id": "5378410", "name": "Skullduggery!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:06+00:00", "app_id": "5406120", "name": "Oh My EGG!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:08+00:00", "app_id": "5407070", "name": "Those Left Behind", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:09+00:00", "app_id": "5428140", "name": "Sharks and Turtles", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:11+00:00", "app_id": "5436030", "name": "风起六合", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:12+00:00", "app_id": "5450960", "name": "Domino Checkers", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:14+00:00", "app_id": "5455330", "name": "DIMENSIONS: The Complete Trilogy", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:15+00:00", "app_id": "5456940", "name": "Fractured Ascension", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:17+00:00", "app_id": "5467010", "name": "尽算大元：挑动黄河天下反", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:18+00:00", "app_id": "5467020", "name": "Skill Football", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:20+00:00", "app_id": "5473240", "name": "PowderLine", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:21+00:00", "app_id": "5489040", "name": "Cardfall Keep: A Roguelite Tower Defense", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:23+00:00", "app_id": "5490540", "name": "HOSHIRA", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:24+00:00", "app_id": "5496330", "name": "WISPLORN", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:26+00:00", "app_id": "5515060", "name": "FERROCADE", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:27+00:00", "app_id": "5528160", "name": "Emberia: Cozy Apocalypse", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:29+00:00", "app_id": "5533040", "name": "Eye'll Be Watching", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:30+00:00", "app_id": "5535500", "name": "星ふる夜の庭", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:32+00:00", "app_id": "5543130", "name": "Hangar Hustle", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:33+00:00", "app_id": "5546510", "name": "Halloween Quest Retreat", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:35+00:00", "app_id": "5554590", "name": "Weather Wars", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:36+00:00", "app_id": "5555560", "name": "Demarche", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:38+00:00", "app_id": "5558570", "name": "Exhaust: Scarline", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:39+00:00", "app_id": "5567970", "name": "Ice Fishing", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:41+00:00", "app_id": "5569960", "name": "RollBound", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:42+00:00", "app_id": "5576570", "name": "Pixel Buster", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:44+00:00", "app_id": "5578270", "name": "Merit Idle: Three Kingdoms", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:46+00:00", "app_id": "5579300", "name": "Feed The Loop", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:00:53+00:00", "app_id": "5582820", "name": "ROOMCORE", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:01+00:00", "app_id": "5583190", "name": "Alchemic Days: Explore, Craft, and the Contes", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:03+00:00", "app_id": "5583450", "name": "深渊战场 Abyss Battleeield", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:04+00:00", "app_id": "5588670", "name": "Devour All: From Grub to Sky Dragon", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:05+00:00", "app_id": "5591270", "name": "ToutouFish", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:07+00:00", "app_id": "5594970", "name": "Hortus Scape", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:09+00:00", "app_id": "5600290", "name": "Suitoru City", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:10+00:00", "app_id": "5601520", "name": "ReːVolition", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:12+00:00", "app_id": "5605160", "name": "Hatchcrank", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:13+00:00", "app_id": "5606930", "name": "HorseShitShovel", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:15+00:00", "app_id": "5611640", "name": "A Thousand Horizons: Iceland", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:16+00:00", "app_id": "5615760", "name": "BUZKASHI: Helmet recommended", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:17+00:00", "app_id": "5624310", "name": "Gunship Gods", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:19+00:00", "app_id": "5627110", "name": "Paper Cover", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:20+00:00", "app_id": "5629590", "name": "Show Me The Card", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:22+00:00", "app_id": "5631690", "name": "Bound to Paradise", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:23+00:00", "app_id": "5633780", "name": "Mulle Meck bygger bilar", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:25+00:00", "app_id": "5633790", "name": "Mulle Meck bygger båtar", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:27+00:00", "app_id": "5634260", "name": "Wicked Worlds: Wicked Wyoming", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:28+00:00", "app_id": "5645110", "name": "Nights of Thunder", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:29+00:00", "app_id": "5646580", "name": "love with rain", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:31+00:00", "app_id": "5647260", "name": "Hellbound Frontier", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:33+00:00", "app_id": "5653710", "name": "Megaslop", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:34+00:00", "app_id": "5653920", "name": "WAKING HUNTER", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:36+00:00", "app_id": "5656030", "name": "Glass Half Broken", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:37+00:00", "app_id": "5657970", "name": "Aimcheats", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:39+00:00", "app_id": "5660820", "name": "City Shop Master", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:41+00:00", "app_id": "5667630", "name": "出千夜", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:42+00:00", "app_id": "5668940", "name": "The Study of Magic", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:43+00:00", "app_id": "5669020", "name": "MAHJONG", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:45+00:00", "app_id": "5669660", "name": "I Like Nights in Video Games", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:46+00:00", "app_id": "5670520", "name": "Sky Dog Flight Simulator", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:01:54+00:00", "app_id": "5671420", "name": "PirateSlop Royale", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:02+00:00", "app_id": "5679880", "name": "A Hundred Years of Cats", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:03+00:00", "app_id": "5679920", "name": "Tactical Chase: Saigon", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:05+00:00", "app_id": "5680640", "name": "杨戬传之封神残卷", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:06+00:00", "app_id": "5681360", "name": "Grandpa's Questionable Burgers", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:08+00:00", "app_id": "5681540", "name": "Bonkeh Bonk", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:09+00:00", "app_id": "5684300", "name": "Yumeka with You", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:11+00:00", "app_id": "5684320", "name": "Azure Ironwing", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:12+00:00", "app_id": "5685130", "name": "NTR 婚禮倒數", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:14+00:00", "app_id": "5685190", "name": "Plant in a Cave", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:15+00:00", "app_id": "5687190", "name": "Pillowpuff Paradise", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:17+00:00", "app_id": "5692730", "name": "Container Lottery", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:18+00:00", "app_id": "5695590", "name": "Page by Page: Tidy Up the Forgotten Libraries", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:19+00:00", "app_id": "5702500", "name": "BONDS OF DESTINY: Theo's Awakening", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:21+00:00", "app_id": "5715620", "name": "There's a BOMB strapped to my chest", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:23+00:00", "app_id": "5731990", "name": "Too Many Cats in My Deck", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:24+00:00", "app_id": "5733010", "name": "Hammer and Stack", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:25+00:00", "app_id": "5735230", "name": "Rogue Laika Chess", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:27+00:00", "app_id": "5736470", "name": "MyriaSands", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:28+00:00", "app_id": "5737020", "name": "Grimvald", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:30+00:00", "app_id": "5747660", "name": "Copper Circuit", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:32+00:00", "app_id": "5749750", "name": "Find 9999 Capsules and Collect Them!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:33+00:00", "app_id": "5761470", "name": "I Have No Eyes and I Must See", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:35+00:00", "app_id": "5762200", "name": "Shinobrawl", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:36+00:00", "app_id": "5766310", "name": "Hired War", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:38+00:00", "app_id": "5767280", "name": "ReCraie", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:39+00:00", "app_id": "5767640", "name": "Stone Into Gold", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:40+00:00", "app_id": "5769650", "name": "Heavy Rig", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:42+00:00", "app_id": "5770490", "name": "I Came for Cards", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:44+00:00", "app_id": "5770880", "name": "FERAL", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:45+00:00", "app_id": "5770910", "name": "Ding Dong Van", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:02:53+00:00", "app_id": "5772850", "name": "Millennium Bug", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:00+00:00", "app_id": "5774180", "name": "DiscordBotForge [DBF]", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:02+00:00", "app_id": "5775300", "name": "Bullet Paradox", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:04+00:00", "app_id": "5777310", "name": "The Rite of Khonakin", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:05+00:00", "app_id": "5777410", "name": "Korean Spa Simulator", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:07+00:00", "app_id": "5777850", "name": "Phimai Cafe", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:08+00:00", "app_id": "5779060", "name": "Tiny Puffer", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:10+00:00", "app_id": "5779680", "name": "Mountain Parking Simulator", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:11+00:00", "app_id": "5780160", "name": "Robo Mayhem", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:13+00:00", "app_id": "5783240", "name": "FZN Frenzy Run", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:14+00:00", "app_id": "5783290", "name": "Sunhallow", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:15+00:00", "app_id": "5783340", "name": "Fishing With Friends", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:17+00:00", "app_id": "5783480", "name": "Toilet Plunger", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:18+00:00", "app_id": "5785970", "name": "I Hate Sunflowers", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:20+00:00", "app_id": "5786970", "name": "My Little Susie", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:21+00:00", "app_id": "5787870", "name": "Toop's Little Hours", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:22+00:00", "app_id": "5788300", "name": "Tidy Up The Space Station", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:24+00:00", "app_id": "5789370", "name": "Village Cricket Club", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:25+00:00", "app_id": "5794300", "name": "Frame Generation & FPS Limiter", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:27+00:00", "app_id": "5794930", "name": "Scola's Adventure", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:28+00:00", "app_id": "5797460", "name": "东方幻月夜 ~ Touhou Phantom Moon", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:30+00:00", "app_id": "5797740", "name": "TURNSTONE", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:31+00:00", "app_id": "5798800", "name": "Hemland: A Fjord Saga", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:33+00:00", "app_id": "5798840", "name": "ROULETTERNAL", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:35+00:00", "app_id": "5799830", "name": "Police Station Tidy Up", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:36+00:00", "app_id": "5800110", "name": "Blindside: Bad Beat", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:38+00:00", "app_id": "5800120", "name": "网吧生存记", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:39+00:00", "app_id": "5800490", "name": "Trench Engr.", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:41+00:00", "app_id": "5800640", "name": "Tidy Up Atlantis", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:42+00:00", "app_id": "5801220", "name": "VOXELCHEMY: Element Alchemy", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:44+00:00", "app_id": "5801410", "name": "IdolYume", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:45+00:00", "app_id": "5801800", "name": "小小冒险村", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:03:53+00:00", "app_id": "5802040", "name": "Fish Foundry", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:01+00:00", "app_id": "5804670", "name": "Hextale", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:02+00:00", "app_id": "5805480", "name": "Inkhaven", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:04+00:00", "app_id": "5806460", "name": "Speed Shooting Training", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:05+00:00", "app_id": "5806560", "name": "Tiny Travels", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:07+00:00", "app_id": "5806810", "name": "Last Outpost Tycoon", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:09+00:00", "app_id": "5806960", "name": "UNDER THE TONGUE", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:10+00:00", "app_id": "5807030", "name": "Mission Not Possible", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:12+00:00", "app_id": "5807940", "name": "Street Empire", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:13+00:00", "app_id": "5807970", "name": "三国随机塔防", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:14+00:00", "app_id": "5809160", "name": "Dog Chat", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:16+00:00", "app_id": "5810000", "name": "Stop Dying There!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:17+00:00", "app_id": "5814470", "name": "Cloudline", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:19+00:00", "app_id": "5815460", "name": "Drench Warfare", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:20+00:00", "app_id": "5815590", "name": "The Fisherman: Escape Room", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:22+00:00", "app_id": "5817870", "name": "Tidy Up The Upside Down Museum", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:23+00:00", "app_id": "5818220", "name": "餘響", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:25+00:00", "app_id": "5818360", "name": "Toybox Rivals", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:26+00:00", "app_id": "5820340", "name": "Abebeland: Lucky by Skill!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:28+00:00", "app_id": "5821130", "name": "CUBE BREAK", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:29+00:00", "app_id": "5821540", "name": "HexFront", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:31+00:00", "app_id": "5821810", "name": "The Bookbinder's Cottage", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:32+00:00", "app_id": "5822250", "name": "Last Relay", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:33+00:00", "app_id": "5822310", "name": "HSK Raider: Merchant Pirates of WW2", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:35+00:00", "app_id": "5822700", "name": "Cheap MIDI Player", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:36+00:00", "app_id": "5822990", "name": "The Great Change", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:38+00:00", "app_id": "5823580", "name": "Edgie Cats 桌面基米", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:39+00:00", "app_id": "5823620", "name": "Mushroom Sort", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:41+00:00", "app_id": "5823650", "name": "The Egg Job", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:42+00:00", "app_id": "5823950", "name": "One More Alien?", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:44+00:00", "app_id": "5824040", "name": "STAR SHEEP FESTIVAL", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:45+00:00", "app_id": "5824120", "name": "Gem Collector", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:04:53+00:00", "app_id": "5824680", "name": "Volley", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:01+00:00", "app_id": "5825150", "name": "ZorcMaw", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:02+00:00", "app_id": "5826320", "name": "Rise of the Guild: Fantasy City Builder", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:03+00:00", "app_id": "5826650", "name": "Take My Money", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:05+00:00", "app_id": "5827380", "name": "Anymal", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:06+00:00", "app_id": "5827450", "name": "Little Suits", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:08+00:00", "app_id": "5828790", "name": "Radio Buddy", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:09+00:00", "app_id": "5829350", "name": "Doomsday Hotel: Living Guests, Please Sign In", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:11+00:00", "app_id": "5829680", "name": "The Last Ledger", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:12+00:00", "app_id": "5830250", "name": "Do Come Back Alive", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:14+00:00", "app_id": "5830470", "name": "The Earth Is a Cube", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:16+00:00", "app_id": "5831030", "name": "Vector Core", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:17+00:00", "app_id": "5831240", "name": "Hotel Sunrise", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:18+00:00", "app_id": "5831880", "name": "Rockremental", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:20+00:00", "app_id": "5833810", "name": "Not an Island Yet", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:22+00:00", "app_id": "5834620", "name": "Xenotheca", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:23+00:00", "app_id": "5835780", "name": "Meadow Fishing", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:25+00:00", "app_id": "5836190", "name": "GRIDDECAY", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:26+00:00", "app_id": "5836710", "name": "Way Too Much Popcorn", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:28+00:00", "app_id": "5836720", "name": "Sorry About Your Window", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:29+00:00", "app_id": "5837300", "name": "Intergalactic Wrestling League", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:31+00:00", "app_id": "5837610", "name": "67 Million Balls", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:32+00:00", "app_id": "5837970", "name": "Dessert War", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:34+00:00", "app_id": "5838200", "name": "What He Left", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:36+00:00", "app_id": "5838210", "name": "CICADA SIRENS", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:37+00:00", "app_id": "5839380", "name": "Melon-Deuxie", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:39+00:00", "app_id": "5839770", "name": "9 to 5", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:40+00:00", "app_id": "5841580", "name": "Patodromo Quack To A Billion", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:41+00:00", "app_id": "5843100", "name": "Pig Hunt", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:43+00:00", "app_id": "5843340", "name": "HAKORO: 3D Desktop Maker", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:44+00:00", "app_id": "5843670", "name": "RigBottom", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:46+00:00", "app_id": "5843710", "name": "VOIDBLOOM", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:05:54+00:00", "app_id": "5844350", "name": "Kinhold", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:02+00:00", "app_id": "5844540", "name": "Xenolife", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:03+00:00", "app_id": "5844580", "name": "Rakugaki Composer", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:05+00:00", "app_id": "5844730", "name": "Percymochi", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:06+00:00", "app_id": "5846280", "name": "Critters of Sanilob", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:08+00:00", "app_id": "5846590", "name": "Look Busy", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:09+00:00", "app_id": "5846650", "name": "Everlasting Rot", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:10+00:00", "app_id": "5846810", "name": "LuceDesk", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:12+00:00", "app_id": "5846870", "name": "Floating City", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:13+00:00", "app_id": "5847100", "name": "DUMBHAM", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:15+00:00", "app_id": "5847160", "name": "Mutaconda: Snake Online", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:16+00:00", "app_id": "5847420", "name": "COUNTERPULL", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:18+00:00", "app_id": "5847930", "name": "Nightwall Zombie", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:19+00:00", "app_id": "5849230", "name": "Incremental Tobacco INC", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:21+00:00", "app_id": "5849330", "name": "VTuberにスパチャを投げ続けた結果www", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:22+00:00", "app_id": "5849570", "name": "Morang: clean and sort", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:24+00:00", "app_id": "5849700", "name": "Stink!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:25+00:00", "app_id": "5850440", "name": "Void Mecha Tactics", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:26+00:00", "app_id": "5850810", "name": "Ball & Brawl", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:28+00:00", "app_id": "5852430", "name": "Stelebound", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:29+00:00", "app_id": "5852480", "name": "My Nerd Girlfriend's Bully", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:31+00:00", "app_id": "5852600", "name": "Desktop Wonders", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:32+00:00", "app_id": "5852690", "name": "Wings Golf", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:34+00:00", "app_id": "5853040", "name": "Deep Toxic", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:35+00:00", "app_id": "5853760", "name": "Amor Ex Machina: A Waifu to Remember", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:37+00:00", "app_id": "5854720", "name": "DICEOMANCY", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:39+00:00", "app_id": "5854810", "name": "Jingle Belts", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:40+00:00", "app_id": "5855430", "name": "Soul Lantern", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:42+00:00", "app_id": "5855440", "name": "Off Court", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:43+00:00", "app_id": "5855850", "name": "Idle Dreamstate", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:45+00:00", "app_id": "5855870", "name": "Tinyport: Idle Airport", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:06:52+00:00", "app_id": "5856650", "name": "Set in Stone", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:01+00:00", "app_id": "5856680", "name": "The Way Back", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:02+00:00", "app_id": "5857070", "name": "Solace Island", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:03+00:00", "app_id": "5857090", "name": "Dude Drinks the Ocean", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:05+00:00", "app_id": "5858010", "name": "まちがい探し3D", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:06+00:00", "app_id": "5858200", "name": "回声之翼", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:08+00:00", "app_id": "5858520", "name": "Rotmart", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:09+00:00", "app_id": "5858560", "name": "Lowgate", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:11+00:00", "app_id": "5858630", "name": "Where Star Lands", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:12+00:00", "app_id": "5858720", "name": "Perish of Peons", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:14+00:00", "app_id": "5859130", "name": "Last One", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:16+00:00", "app_id": "5859240", "name": "SCORE80 -Continue-", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:17+00:00", "app_id": "5859410", "name": "Lamplight: Post 71", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:19+00:00", "app_id": "5859470", "name": "Desktop Xuniverse", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:20+00:00", "app_id": "5859520", "name": "Mess Before Christmas", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:21+00:00", "app_id": "5859840", "name": "Money Print Lane", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:23+00:00", "app_id": "5861110", "name": "Wrong Bones", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:24+00:00", "app_id": "5861190", "name": "逆死之路", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:26+00:00", "app_id": "5861200", "name": "Desktop Critter Street", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:27+00:00", "app_id": "5861330", "name": "Gagik Takes All VII: Soviet Hobo In Tallinn", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:29+00:00", "app_id": "5861340", "name": "Texas Holdem: Poker & Stocks", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:30+00:00", "app_id": "5861450", "name": "Thornbound: The Witch's Forge", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:31+00:00", "app_id": "5861570", "name": "Snookered", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:33+00:00", "app_id": "5861690", "name": "Atoll Betrayal", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:35+00:00", "app_id": "5861800", "name": "Don't Flip the Switch", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:36+00:00", "app_id": "5861810", "name": "BILADA: Marble Universe", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:38+00:00", "app_id": "5861850", "name": "AirTiger Strike Remastered", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:39+00:00", "app_id": "5862060", "name": "General of Panzers", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:41+00:00", "app_id": "5862110", "name": "Bunnysill", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:42+00:00", "app_id": "5862300", "name": "PTZ", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:44+00:00", "app_id": "5862870", "name": "NewSea", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:45+00:00", "app_id": "5863080", "name": "HYAKKI: Hundred Candles", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:07:53+00:00", "app_id": "5863130", "name": "Into the Hole", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:01+00:00", "app_id": "5863210", "name": "Tobin's Cave", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:02+00:00", "app_id": "5863270", "name": "A Luxury Apartment, Trust Me", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:04+00:00", "app_id": "5863350", "name": "Smash That Melon!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:05+00:00", "app_id": "5863380", "name": "Sengi", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:06+00:00", "app_id": "5863400", "name": "Sorry, Boki!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:08+00:00", "app_id": "5863440", "name": "Scrap to Rocket", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:09+00:00", "app_id": "5863500", "name": "SpringRain", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:11+00:00", "app_id": "5863840", "name": "Ice to Millions", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:13+00:00", "app_id": "5863850", "name": "Trader Warrior", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:14+00:00", "app_id": "5863970", "name": "OvO: Offense vs Offense", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:16+00:00", "app_id": "5864020", "name": "You Are the Piggy Bank", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:17+00:00", "app_id": "5864040", "name": "Order of the Stone", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:19+00:00", "app_id": "5864050", "name": "Knock on Bone", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:20+00:00", "app_id": "5864170", "name": "Zombie Domination", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:22+00:00", "app_id": "5864250", "name": "Black Rope Hell - Chinese Ghost Stories", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:23+00:00", "app_id": "5864290", "name": "Deadshift Zombies", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:25+00:00", "app_id": "5864410", "name": "All the Lights Below", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:26+00:00", "app_id": "5864460", "name": "Final Freeway", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:27+00:00", "app_id": "5864470", "name": "One Hero War: Magic Auto Battler Rogue Bound", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:29+00:00", "app_id": "5864500", "name": "Hoop Dynasty: Rise of Rowan", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:30+00:00", "app_id": "5865110", "name": "Wizard Arena", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:32+00:00", "app_id": "5865130", "name": "Tiny Globes", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:33+00:00", "app_id": "5865190", "name": "PAYLOAD", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:35+00:00", "app_id": "5865360", "name": "Just 100 Million More", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:36+00:00", "app_id": "5865390", "name": "Star Fist", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:38+00:00", "app_id": "5865540", "name": "The Billion-Dollar Cartridge", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:40+00:00", "app_id": "5865570", "name": "叮！面包出炉啦", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:41+00:00", "app_id": "5865580", "name": "Rampart Knights", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:43+00:00", "app_id": "5865670", "name": "Renzukai Survivor", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:44+00:00", "app_id": "5865730", "name": "Root Access", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:46+00:00", "app_id": "5865920", "name": "Gilded Vigil", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:08:54+00:00", "app_id": "5865950", "name": "Block Chess", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:02+00:00", "app_id": "5865960", "name": "DEATHGRIP", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:04+00:00", "app_id": "5866110", "name": "Crown of Black Sails", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:05+00:00", "app_id": "5866130", "name": "Tiny Hell", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:07+00:00", "app_id": "5866210", "name": "Red Snow 1943", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:08+00:00", "app_id": "5866250", "name": "BusJam", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:10+00:00", "app_id": "5866350", "name": "I'm Really Really Scared", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:11+00:00", "app_id": "5866520", "name": "F4TE", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:13+00:00", "app_id": "5866580", "name": "Last Call in Taksim", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:14+00:00", "app_id": "5866660", "name": "Gammon Hall", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:16+00:00", "app_id": "5866710", "name": "Going Going Ghoul", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:17+00:00", "app_id": "5866890", "name": "Got Wood?", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:19+00:00", "app_id": "5867130", "name": "M.I.A The Jungle eats YOU", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:20+00:00", "app_id": "5867210", "name": "Biplane Battle!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:22+00:00", "app_id": "5867270", "name": "Voidshaft", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:23+00:00", "app_id": "5867360", "name": "Pits Parlor", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:25+00:00", "app_id": "5867630", "name": "Sim Hero", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:26+00:00", "app_id": "5867640", "name": "Dog Land", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:28+00:00", "app_id": "5867720", "name": "Memory Leak", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:29+00:00", "app_id": "5867830", "name": "Dragonhunt Oath", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:31+00:00", "app_id": "5867880", "name": "Desktop Hero", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:32+00:00", "app_id": "5867920", "name": "CHROMESS", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:34+00:00", "app_id": "5868010", "name": "Last Gallon", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:35+00:00", "app_id": "5868020", "name": "Ctrl Alt Timber", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:37+00:00", "app_id": "5868100", "name": "Fable Survivors", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:38+00:00", "app_id": "5868130", "name": "1 Billion Cows", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:40+00:00", "app_id": "5868150", "name": "Intergalactic Kumite", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:41+00:00", "app_id": "5868460", "name": "Corona Regni: 1241", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:43+00:00", "app_id": "5868470", "name": "Mochi Mayday!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:44+00:00", "app_id": "5868510", "name": "Waffle Truck Simulator", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:45+00:00", "app_id": "5868590", "name": "WORDLACE: Voyage", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:09:53+00:00", "app_id": "5868630", "name": "Spin Towers", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:01+00:00", "app_id": "5869040", "name": "みむむちゃんのおきもちラブリーズ-Everted Dream-", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:02+00:00", "app_id": "5869310", "name": "Aethersteel: Tank Wars", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:04+00:00", "app_id": "5869390", "name": "Slot Bounce Squad", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:06+00:00", "app_id": "5869430", "name": "Debt Engine", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:07+00:00", "app_id": "5869630", "name": "High Ground", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:09+00:00", "app_id": "5869650", "name": "Apocalypse Fortress: Incremental", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:10+00:00", "app_id": "5869660", "name": "One-Armed Army", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:12+00:00", "app_id": "5869700", "name": "AUDION", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:13+00:00", "app_id": "5869710", "name": "Voidline: Last Convoy", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:15+00:00", "app_id": "5869850", "name": "Crisis 21", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:16+00:00", "app_id": "5869930", "name": "SÌN-HŌ", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:17+00:00", "app_id": "5870360", "name": "SUSHI HELL", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:19+00:00", "app_id": "5870420", "name": "Loopkeep", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:21+00:00", "app_id": "5870490", "name": "The Lake of Owl Eye", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:22+00:00", "app_id": "5870500", "name": "Goon Together", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:24+00:00", "app_id": "5870550", "name": "NAIAS: World Splash Tour", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:25+00:00", "app_id": "5870710", "name": "100 Million Roaches in My Room", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:27+00:00", "app_id": "5870920", "name": "Konnichi Unko", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:29+00:00", "app_id": "5871090", "name": "Cryptworn", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:30+00:00", "app_id": "5871120", "name": "Slots Defense", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:32+00:00", "app_id": "5871130", "name": "KALUVEK!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:33+00:00", "app_id": "5871390", "name": "EMP: Welcome to Ed's Spa", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:35+00:00", "app_id": "5871840", "name": "Jack's Socks", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:36+00:00", "app_id": "5871880", "name": "Avarra", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:38+00:00", "app_id": "5872000", "name": "Oh My Geode!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:39+00:00", "app_id": "5872020", "name": "Windowkins: Playful Desktop Pets", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:41+00:00", "app_id": "5872270", "name": "Orbital Desktop", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:42+00:00", "app_id": "5872380", "name": "Knockout Club", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:44+00:00", "app_id": "5872420", "name": "Bird's-Eye View", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:45+00:00", "app_id": "5872560", "name": "Escape From ChuPink", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:47+00:00", "app_id": "5872970", "name": "Hook, Line & Whiskers", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:10:54+00:00", "app_id": "5872990", "name": "PAINTER", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:03+00:00", "app_id": "5873210", "name": "Element 118: Atomic Factory", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:04+00:00", "app_id": "5873370", "name": "The Shaft: Empire Below", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:05+00:00", "app_id": "5873390", "name": "BUNNY BASEBALL", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:07+00:00", "app_id": "5873690", "name": "Gonna Get You", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:08+00:00", "app_id": "5873730", "name": "Boom... Fireball!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:10+00:00", "app_id": "5873970", "name": "Overtime Is Mandatory", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:11+00:00", "app_id": "5874020", "name": "Bayan Ko", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:13+00:00", "app_id": "5874060", "name": "Moto City Life", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:14+00:00", "app_id": "5874100", "name": "SCP: Site Architect", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:16+00:00", "app_id": "5879930", "name": "Purr, Pack, Payoff!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:17+00:00", "app_id": "5881100", "name": "EMANATION", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:18+00:00", "app_id": "5884070", "name": "Sold As-Is", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:20+00:00", "app_id": "5886100", "name": "Furry Miss Wolf", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:21+00:00", "app_id": "5887580", "name": "Advantage Football", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:23+00:00", "app_id": "5900070", "name": "Undress Me Like a Stolen Renoir", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:25+00:00", "app_id": "3066900", "name": "Crusader: No Regret™", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:26+00:00", "app_id": "3067090", "name": "Wing Commander™: Academy", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:27+00:00", "app_id": "3067100", "name": "Wing Commander™: Armada", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:29+00:00", "app_id": "3067110", "name": "Strike Commander™", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:30+00:00", "app_id": "3067120", "name": "Wing Commander™ Prophecy: 30th Anniversary Edition", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:31+00:00", "app_id": "3067130", "name": "Privateer 2: The Darkening: 30th Anniversary Edition", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:33+00:00", "app_id": "3067480", "name": "Ultima™ I: The First Age of Darkness", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:34+00:00", "app_id": "3067490", "name": "Ultima II™", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:36+00:00", "app_id": "3067500", "name": "Ultima™ III: Exodus", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:37+00:00", "app_id": "3067510", "name": "Ultima™  IV: Quest of the Avatar", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:39+00:00", "app_id": "3067520", "name": "Ultima™ V: Warriors of Destiny", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:40+00:00", "app_id": "3067530", "name": "Ultima™ VI: The False Prophet", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:42+00:00", "app_id": "3067540", "name": "Ultima™ VII: The Complete Edition", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:43+00:00", "app_id": "3067550", "name": "Ultima™ VIII Gold Edition", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:45+00:00", "app_id": "3067560", "name": "Ultima™ IX: Ascension", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:11:53+00:00", "app_id": "3067580", "name": "Ultima™ Underworld 1", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:01+00:00", "app_id": "3067590", "name": "Ultima™ Underworld II", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:02+00:00", "app_id": "3140580", "name": "Escape From Streamer House", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:04+00:00", "app_id": "3356940", "name": "HIRU : Mansa Assegai", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:05+00:00", "app_id": "3690590", "name": "Swarmfall", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:07+00:00", "app_id": "3935550", "name": "BandiCamera", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:08+00:00", "app_id": "4087990", "name": "Voltage Veil", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:10+00:00", "app_id": "4144410", "name": "TiNk", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:11+00:00", "app_id": "4177350", "name": "Quack Ball!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:13+00:00", "app_id": "4213220", "name": "Sushi Go Party!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:15+00:00", "app_id": "4266280", "name": "Zombie Industrial Complex", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:16+00:00", "app_id": "4316770", "name": "Gladiotron", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:18+00:00", "app_id": "4327800", "name": "Reinvaders", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:20+00:00", "app_id": "4354710", "name": "Forsaken Village", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:21+00:00", "app_id": "4431890", "name": "Barely Developers", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:23+00:00", "app_id": "4526950", "name": "MILFs World", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:24+00:00", "app_id": "4634150", "name": "Grape Stomper", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:26+00:00", "app_id": "4638950", "name": "Early Hustle", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:27+00:00", "app_id": "4653430", "name": "UNDEAD BLOOD", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:29+00:00", "app_id": "4671950", "name": "Bloomstead", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:30+00:00", "app_id": "4694820", "name": "Normandie", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:32+00:00", "app_id": "4709030", "name": "Sip of Poison", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:33+00:00", "app_id": "4748680", "name": "Ballin Idle Pet Tycoon", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:35+00:00", "app_id": "4791390", "name": "Afterwire", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:37+00:00", "app_id": "4817200", "name": "Pet that Dog", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:38+00:00", "app_id": "4889160", "name": "Sr Fox", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:40+00:00", "app_id": "4916730", "name": "Christmas Inc", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:41+00:00", "app_id": "4924690", "name": "Sex & Life: Sweet Home", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:43+00:00", "app_id": "4934230", "name": "Cleaner Densetsu", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:45+00:00", "app_id": "4939580", "name": "Chronogoblin", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:46+00:00", "app_id": "4952250", "name": "Yo Ho Ho And A Rubber Duck", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:48+00:00", "app_id": "4961920", "name": "Where's my order?", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:12:56+00:00", "app_id": "5006760", "name": "03:17", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:04+00:00", "app_id": "5008360", "name": "Sort The Mons", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:06+00:00", "app_id": "5020500", "name": "ShopStock", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:07+00:00", "app_id": "5037440", "name": "TepuLink", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:08+00:00", "app_id": "5067560", "name": "Cuck Chair Casino", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:10+00:00", "app_id": "5102260", "name": "Mini Crime City", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:12+00:00", "app_id": "5111930", "name": "Rally Panic with the BRO!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:13+00:00", "app_id": "5114510", "name": "My Empire MUST Grow", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:15+00:00", "app_id": "5147760", "name": "Disc-yphus", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:16+00:00", "app_id": "5182450", "name": "Survivor Wars: Online", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:18+00:00", "app_id": "5193400", "name": "Sunshine Faded Into Espresso", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:19+00:00", "app_id": "5194980", "name": "Splitter", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:21+00:00", "app_id": "5202550", "name": "Mushroom Mushroom", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:23+00:00", "app_id": "5209120", "name": "10 MILLION MINIONS", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:24+00:00", "app_id": "5222730", "name": "Callback Crew", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:26+00:00", "app_id": "5224490", "name": "Imago.Zero", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:27+00:00", "app_id": "5230320", "name": "The Legend of Legendaria: Where Legends are Born", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:29+00:00", "app_id": "5272840", "name": "No Such Mountain", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:30+00:00", "app_id": "5274850", "name": "Our Art Show", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:32+00:00", "app_id": "5281120", "name": "Super Doodle Mega War", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:34+00:00", "app_id": "5289410", "name": "Pub Ball", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:35+00:00", "app_id": "5302390", "name": "美职篮奇迹梦之队", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:37+00:00", "app_id": "5303230", "name": "Kingdom Puzzles", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:38+00:00", "app_id": "5305170", "name": "Dildo Simulator", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:40+00:00", "app_id": "5310740", "name": "Cat Solitaire", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:42+00:00", "app_id": "5326090", "name": "Demidoff Corp Pico", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:44+00:00", "app_id": "5346930", "name": "Goblin Industries", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:45+00:00", "app_id": "5348490", "name": "MESA", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:47+00:00", "app_id": "5352940", "name": "DUSKCRAWLER Minesweeper RPG", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:48+00:00", "app_id": "5352950", "name": "Scrap Slot Arena", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:50+00:00", "app_id": "5360650", "name": "Spellraid", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:13:58+00:00", "app_id": "5360840", "name": "Cosmic Odds", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:05+00:00", "app_id": "5365890", "name": "Avizora", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:07+00:00", "app_id": "5371390", "name": "Finnigan's Magical Puppets", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:09+00:00", "app_id": "5386080", "name": "SearchBattle", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:10+00:00", "app_id": "5387070", "name": "Contest Lab", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:12+00:00", "app_id": "5389320", "name": "SEXVIRUS.exe", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:13+00:00", "app_id": "5389630", "name": "Loot Hole", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:15+00:00", "app_id": "5390930", "name": "Guild Adventures", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:16+00:00", "app_id": "5396190", "name": "Drop Rogue", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:18+00:00", "app_id": "5399260", "name": "Heroes Never Rest", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:20+00:00", "app_id": "5401340", "name": "Tunak Wheel Launch", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:21+00:00", "app_id": "5401570", "name": "Memory Games Winter", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:23+00:00", "app_id": "5422590", "name": "Memory Games Coniferous Trees", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:24+00:00", "app_id": "5422610", "name": "Memory Games Deciduous Trees", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:26+00:00", "app_id": "5422630", "name": "Memory Games Pets", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:27+00:00", "app_id": "5422650", "name": "Memory Games Poultry", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:29+00:00", "app_id": "5425310", "name": "Writelings", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:30+00:00", "app_id": "5426620", "name": "De Tocht", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:32+00:00", "app_id": "5427820", "name": "Cargo Boats", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:33+00:00", "app_id": "5428860", "name": "A.L.B. AirLand Battle", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:35+00:00", "app_id": "5429530", "name": "Just Beat It", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:36+00:00", "app_id": "5429600", "name": "Sea Adventure", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:38+00:00", "app_id": "5430170", "name": "Hay In A Needle Stack Simulator", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:39+00:00", "app_id": "5438070", "name": "Long Shot", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:41+00:00", "app_id": "5439100", "name": "Spotlight Tennis", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:42+00:00", "app_id": "5446730", "name": "Willow Lake Food Park", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:44+00:00", "app_id": "5449260", "name": "Desk Harvest", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:46+00:00", "app_id": "5451730", "name": "In-Security 2", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:47+00:00", "app_id": "5456990", "name": "FOLDEAD", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:48+00:00", "app_id": "5458160", "name": "RIP ME!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:50+00:00", "app_id": "5460480", "name": "Traincremental: A Cozy Clay Railway", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:14:58+00:00", "app_id": "5461730", "name": "Claws of Destiny: Complete Edition", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:05+00:00", "app_id": "5466330", "name": "敲敲小镇：桌面锻造物语", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:07+00:00", "app_id": "5470970", "name": "ICE Wars", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:08+00:00", "app_id": "5472360", "name": "太空超市大整理", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:10+00:00", "app_id": "5473090", "name": "Landfill Cleanup", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:12+00:00", "app_id": "5477380", "name": "Desire Beach Holiday", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:13+00:00", "app_id": "5479430", "name": "PluggedInCats", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:14+00:00", "app_id": "5479980", "name": "Bottled Ambition", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:16+00:00", "app_id": "5483640", "name": "Mind Over Court", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:17+00:00", "app_id": "5485250", "name": "Companion: Legends", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:19+00:00", "app_id": "5485770", "name": "Meowinks Tidy or Else", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:20+00:00", "app_id": "5486830", "name": "Eldkin", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:21+00:00", "app_id": "5487920", "name": "Machinegun Miners", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:23+00:00", "app_id": "5489960", "name": "Idle Airways", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:24+00:00", "app_id": "5491810", "name": "Whittle Warband: An Incremental Auto-Battler", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:26+00:00", "app_id": "5494250", "name": "Splash Bash: Hot Springs Party", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:27+00:00", "app_id": "5496420", "name": "迷宫：秘能探险 Maze: Arcane Adventure", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:29+00:00", "app_id": "5496590", "name": "PRESIDENT", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:30+00:00", "app_id": "5496770", "name": "Void Demolition Co.", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:32+00:00", "app_id": "5496790", "name": "Ocean Ark: 100 Below", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:33+00:00", "app_id": "5498980", "name": "TIME ANOMALY", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:35+00:00", "app_id": "5501350", "name": "ChemHex", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:36+00:00", "app_id": "5502580", "name": "Brawl Street", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:38+00:00", "app_id": "5502930", "name": "A Dog's Dinner", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:39+00:00", "app_id": "5503200", "name": "EMBERSWORN", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:41+00:00", "app_id": "5505180", "name": "Do You Remember Tap Beat", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:42+00:00", "app_id": "5506690", "name": "怨禍 - 残響の霊屋 -", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:44+00:00", "app_id": "5510630", "name": "Clanker Town", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:45+00:00", "app_id": "5511140", "name": "현재 접속자 1명 (Player Count 1)", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:47+00:00", "app_id": "5511620", "name": "Once Upon a Shelf", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:48+00:00", "app_id": "5514050", "name": "Two Skies: Aevora", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:15:56+00:00", "app_id": "5514670", "name": "Where Is Your Bathroom", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:04+00:00", "app_id": "5515120", "name": "Thicc Magic 2: Elves' Double D-scrimination", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:05+00:00", "app_id": "5517140", "name": "Hentai Milf Overload", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:07+00:00", "app_id": "5518110", "name": "신체 미용사의 기이한 일상", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:09+00:00", "app_id": "5518350", "name": "Mythic Love: Shadow Prince", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:10+00:00", "app_id": "5519530", "name": "Warehouse Drink Sorting Simulator", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:12+00:00", "app_id": "5519540", "name": "Goldshoal", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:13+00:00", "app_id": "5519930", "name": "By the Coast", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:15+00:00", "app_id": "5520500", "name": "汉末霸业·再起", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:16+00:00", "app_id": "5521170", "name": "Impossible Road", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:18+00:00", "app_id": "5521540", "name": "Cinderborn", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:19+00:00", "app_id": "5521880", "name": "Spexl", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:21+00:00", "app_id": "5526350", "name": "Just 19,999 Bricks, Right?", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:22+00:00", "app_id": "5527350", "name": "Queued for Destruction", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:24+00:00", "app_id": "5527940", "name": "Inkfall", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:25+00:00", "app_id": "5528610", "name": "For The Kingdom", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:27+00:00", "app_id": "5529220", "name": "She is in Silence", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:29+00:00", "app_id": "5530330", "name": "Thornroad", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:30+00:00", "app_id": "5530750", "name": "Holdout!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:32+00:00", "app_id": "5531190", "name": "Stormtail", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:33+00:00", "app_id": "5531380", "name": "Deskside Days", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:35+00:00", "app_id": "5532830", "name": "New Age War: Online", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:36+00:00", "app_id": "5532880", "name": "Bluff, You Donkey!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:38+00:00", "app_id": "5533220", "name": "Gloamsail: Captains of the Mist", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:39+00:00", "app_id": "5533240", "name": "Kulob", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:41+00:00", "app_id": "5533370", "name": "Duck Splash", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:42+00:00", "app_id": "5533950", "name": "Fluffy Business", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:44+00:00", "app_id": "5534900", "name": "Jennifer Against Space Aliens", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:46+00:00", "app_id": "5534910", "name": "Poker Night Live", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:47+00:00", "app_id": "5535510", "name": "Hexball", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:48+00:00", "app_id": "5536010", "name": "Prove Him Wrong", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:50+00:00", "app_id": "5536400", "name": "Vital Shell 2", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:16:58+00:00", "app_id": "5536720", "name": "Lagoon Odyssey", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:06+00:00", "app_id": "5536950", "name": "Same Day Tycoon", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:07+00:00", "app_id": "5537030", "name": "Aurenv Audio Stem Separator", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:09+00:00", "app_id": "5537480", "name": "SUFA: Strike Fighter", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:10+00:00", "app_id": "5538120", "name": "Anything Is Fine", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:12+00:00", "app_id": "5538410", "name": "The Way: The Life and Ministry of Jesus", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:13+00:00", "app_id": "5538810", "name": "Drain It All", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:15+00:00", "app_id": "5539360", "name": "GymShot", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:16+00:00", "app_id": "5539580", "name": "Hex Appeal Femboy Futa Witches", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:18+00:00", "app_id": "5540160", "name": "Simple Animated Wallpapers", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:19+00:00", "app_id": "5540340", "name": "Dino Last Survival", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:20+00:00", "app_id": "5540350", "name": "VPuppet", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:22+00:00", "app_id": "5540390", "name": "Crack of Strike", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:23+00:00", "app_id": "5540630", "name": "蛇爵-Serpent Duke", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:25+00:00", "app_id": "5540990", "name": "Hushwell", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:26+00:00", "app_id": "5541480", "name": "Hentai Hot", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:27+00:00", "app_id": "5541490", "name": "Hentai Milf Wife", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:28+00:00", "app_id": "5541500", "name": "Hentai Wild", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:30+00:00", "app_id": "5541530", "name": "Woolfall", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:32+00:00", "app_id": "5541750", "name": "Frontier Miner", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:33+00:00", "app_id": "5542030", "name": "Sector Defense", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:35+00:00", "app_id": "5542220", "name": "Mend", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:36+00:00", "app_id": "5542430", "name": "Swoopla: Swing Racing", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:37+00:00", "app_id": "5542550", "name": "OVERCLOCK: Neon Survival Protocol", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:39+00:00", "app_id": "5542640", "name": "WeirdBus", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:40+00:00", "app_id": "5542760", "name": "Tallymark", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:42+00:00", "app_id": "5543070", "name": "修仙除魔传", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:43+00:00", "app_id": "5543420", "name": "Clara Wraiths 3", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:44+00:00", "app_id": "5543640", "name": "Gang Birds", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:46+00:00", "app_id": "5543670", "name": "Red Lines: Modern Grand Strategy", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:47+00:00", "app_id": "5543680", "name": "Suits & Stallions", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:17:55+00:00", "app_id": "5543930", "name": "Santa's Workshop: Tidy Up Together!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:03+00:00", "app_id": "5544090", "name": "REM-KILL", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:06+00:00", "app_id": "5544530", "name": "Totally Under Control!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:08+00:00", "app_id": "5544560", "name": "Midnight Yakiniku | 深夜焼肉", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:10+00:00", "app_id": "5544940", "name": "Fishly: Desktop Aquarium", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:11+00:00", "app_id": "5545000", "name": "Lily: Containment Protocol", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:13+00:00", "app_id": "5545250", "name": "Rift Jumpers", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:15+00:00", "app_id": "5545340", "name": "So I'm a Planet Cleaner Now?", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:16+00:00", "app_id": "5545370", "name": "Making Ends Meet", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:18+00:00", "app_id": "5545400", "name": "Auction House 2", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:19+00:00", "app_id": "5545470", "name": "Forge More, Mole!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:21+00:00", "app_id": "5545700", "name": "DEAD ZONE: Idle Arsenal RPG", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:22+00:00", "app_id": "5545730", "name": "Hidden Archipelago 2 New Winds", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:24+00:00", "app_id": "5545820", "name": "BÉLA: Back to the Sea!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:26+00:00", "app_id": "5545930", "name": "Kaiju Krush", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:27+00:00", "app_id": "5546030", "name": "Backcheck Hockey Manager", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:29+00:00", "app_id": "5546050", "name": "CellMates", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:30+00:00", "app_id": "5546110", "name": "SwitcHead", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:32+00:00", "app_id": "5546130", "name": "ILLICIT", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:33+00:00", "app_id": "5546230", "name": "Viland Chronicles 维兰德战纪", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:35+00:00", "app_id": "5546940", "name": "Half Faith Tower Origin", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:36+00:00", "app_id": "5546970", "name": "RPG Bouncers", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:38+00:00", "app_id": "5546980", "name": "Deep Outpost", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:39+00:00", "app_id": "5547240", "name": "Kill A Million Zombies", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:41+00:00", "app_id": "5547250", "name": "Pufu", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:42+00:00", "app_id": "5547400", "name": "CoreCrawler", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:44+00:00", "app_id": "5547440", "name": "Dungeon Defense", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:45+00:00", "app_id": "5547480", "name": "Breaking Protocol", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:47+00:00", "app_id": "5547910", "name": "Once Upon a Kill", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:49+00:00", "app_id": "5548000", "name": "A Secret Stay With : Veronica", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:50+00:00", "app_id": "5548020", "name": "Dark Fantasy Vault", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:18:52+00:00", "app_id": "5548320", "name": "Party Home: Tidy Up Together", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:00+00:00", "app_id": "5548370", "name": "CRT TD", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:08+00:00", "app_id": "5548560", "name": "Plough", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:09+00:00", "app_id": "5548680", "name": "Meowward", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:11+00:00", "app_id": "5548820", "name": "Where To Pee? - Urinal Etiquette Simulator", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:12+00:00", "app_id": "5550040", "name": "The Pool Problem", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:14+00:00", "app_id": "5550110", "name": "Underground Evolution", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:16+00:00", "app_id": "5550660", "name": "Vein Defense", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:17+00:00", "app_id": "5550770", "name": "Depthforged", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:18+00:00", "app_id": "5550890", "name": "The Perfect Quest: The Drowned King's Hoard", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:20+00:00", "app_id": "5550940", "name": "The LastShard", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:21+00:00", "app_id": "5551100", "name": "Let's Build Together", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:23+00:00", "app_id": "5551520", "name": "The Shop on Linden Street", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:25+00:00", "app_id": "5552200", "name": "TRUST THE CALL", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:26+00:00", "app_id": "4988390", "name": "マイセリウムクイーン", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:28+00:00", "app_id": "5011330", "name": "AROTA - Tire God", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:29+00:00", "app_id": "5020240", "name": "AR Solution", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:31+00:00", "app_id": "5020510", "name": "Wolfpire 0", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:32+00:00", "app_id": "5039630", "name": "CATCAR Pit Crew", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:34+00:00", "app_id": "5041320", "name": "Roadkill", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:35+00:00", "app_id": "5048270", "name": "Elowen's Travel Notes", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:36+00:00", "app_id": "5050000", "name": "Raceway Sparks", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:38+00:00", "app_id": "5052570", "name": "Travel and Cook!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:40+00:00", "app_id": "5064010", "name": "The Secret Society", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:41+00:00", "app_id": "5069140", "name": "Cradle of Winter", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:43+00:00", "app_id": "5076730", "name": "东方灵境谭", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:45+00:00", "app_id": "5076960", "name": "Hollow Ones", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:46+00:00", "app_id": "5078530", "name": "Taskbar Garden", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:48+00:00", "app_id": "5092130", "name": "Yummyvale", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:49+00:00", "app_id": "5100540", "name": "We Are Problem", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:51+00:00", "app_id": "5101710", "name": "Anxiety Mori", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:19:52+00:00", "app_id": "5106940", "name": "Rind Town", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:00+00:00", "app_id": "5116920", "name": "Pixel Sky Waystation", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:08+00:00", "app_id": "5126640", "name": "SlutCraft", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:09+00:00", "app_id": "5130510", "name": "Gemwise", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:11+00:00", "app_id": "5137670", "name": "Goldfall", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:13+00:00", "app_id": "5148450", "name": "Who Wants To Be Human?", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:14+00:00", "app_id": "5169470", "name": "Below The Blades", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:16+00:00", "app_id": "5172800", "name": "Heroines' Chord", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:18+00:00", "app_id": "5174620", "name": "Defend Wallace", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:19+00:00", "app_id": "5183710", "name": "霓虹末世录", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:21+00:00", "app_id": "5186160", "name": "Mow The Planet", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:23+00:00", "app_id": "5186400", "name": "687 Days on Mars - First Steps", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:24+00:00", "app_id": "5191230", "name": "Spice Pound", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:25+00:00", "app_id": "5193830", "name": "spin boom boom", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:27+00:00", "app_id": "5201750", "name": "Hivetide", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:28+00:00", "app_id": "5204290", "name": "De/Ascend", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:30+00:00", "app_id": "5211610", "name": "Bristles Brews", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:31+00:00", "app_id": "5217930", "name": "ホームズ奇譚", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:33+00:00", "app_id": "5218790", "name": "任意杂货铺", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:34+00:00", "app_id": "5220930", "name": "Marrowsteel", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:35+00:00", "app_id": "5226140", "name": "The Unhidden", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:37+00:00", "app_id": "5226980", "name": "The Procrastination Collection", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:38+00:00", "app_id": "5227720", "name": "Phoning It In", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:39+00:00", "app_id": "5231040", "name": "穢れ憑きの少女鳴海龍也の回奇録", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:41+00:00", "app_id": "5231140", "name": "Everybody MAHJONG!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:43+00:00", "app_id": "5234840", "name": "地牢里的圣女不干活", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:44+00:00", "app_id": "5237400", "name": "Emoji : Tidy Up", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:46+00:00", "app_id": "5237470", "name": "cyberghost", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:47+00:00", "app_id": "5238060", "name": "Lucky Shot VR", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:49+00:00", "app_id": "5238090", "name": "NAQOO: BOLTFIRE", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:50+00:00", "app_id": "5239280", "name": "Wizard Jars: Tidy Up Together", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:20:52+00:00", "app_id": "5243280", "name": "A Game About Picking Fruits", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:00+00:00", "app_id": "5243400", "name": "High Stakes Chess", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:08+00:00", "app_id": "5249580", "name": "Little Waters", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:09+00:00", "app_id": "5252500", "name": "Blueshift Breakdown", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:11+00:00", "app_id": "5254130", "name": "Made for Mages", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:12+00:00", "app_id": "5258570", "name": "Lynxwood: The Secrets Beneath", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:14+00:00", "app_id": "5260050", "name": "The President: 20th Century 2", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:15+00:00", "app_id": "5260120", "name": "Blackwood: A Sétima Safra", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:17+00:00", "app_id": "5265250", "name": "Boxes Grow Cats", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:18+00:00", "app_id": "5265530", "name": "Reign of Hollow", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:20+00:00", "app_id": "5266510", "name": "Fishpals", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:22+00:00", "app_id": "5273360", "name": "Cutting Weight", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:23+00:00", "app_id": "5274880", "name": "Merchants Demise", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:25+00:00", "app_id": "5275070", "name": "I Ching: Chinese Tarot & Wisdom of Change", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:26+00:00", "app_id": "5278700", "name": "Fleet Forge", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:28+00:00", "app_id": "5279330", "name": "Battle Gaze", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:29+00:00", "app_id": "5280800", "name": "GuruGuru Cannon", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:31+00:00", "app_id": "5281140", "name": "国gal笑笑传", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:32+00:00", "app_id": "5283830", "name": "今天你摸鱼了吗！", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:34+00:00", "app_id": "5284300", "name": "Froggy's Delivery", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:36+00:00", "app_id": "5284710", "name": "SHAME", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:37+00:00", "app_id": "5288010", "name": "Clade", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:39+00:00", "app_id": "5295850", "name": "Attunement", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:40+00:00", "app_id": "5296440", "name": "Locard", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:42+00:00", "app_id": "5297330", "name": "Rescuing My Wife", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:43+00:00", "app_id": "5297870", "name": "Hellmouth", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:45+00:00", "app_id": "5297950", "name": "Shape Gomoku", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:46+00:00", "app_id": "5303520", "name": "Amber Eyes", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:48+00:00", "app_id": "5303760", "name": "FMV Game Engine", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:49+00:00", "app_id": "5305410", "name": "GUNGINEER", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:51+00:00", "app_id": "5305480", "name": "Clocking Out", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:21:52+00:00", "app_id": "5306660", "name": "CLOUD PATROL", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:00+00:00", "app_id": "5306790", "name": "Good Girls Get Treats", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:08+00:00", "app_id": "5306860", "name": "A Cup of Cat", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:10+00:00", "app_id": "5308170", "name": "Swing of Things", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:11+00:00", "app_id": "5309190", "name": "冒牌特攻队", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:12+00:00", "app_id": "5309470", "name": "Octodefense", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:14+00:00", "app_id": "5309780", "name": "CONTRACT #001", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:15+00:00", "app_id": "5311140", "name": "Magic Ball Sort", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:17+00:00", "app_id": "5312890", "name": "Silt Out", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:19+00:00", "app_id": "5313130", "name": "Solitaire Crime Stories: Chapter 1", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:20+00:00", "app_id": "5313930", "name": "MILLIONAIRE: THE EXCHANGE", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:22+00:00", "app_id": "5314100", "name": "Rennspiel", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:23+00:00", "app_id": "5316300", "name": "Colony Battle Arena", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:25+00:00", "app_id": "5316900", "name": "TownEmpire", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:27+00:00", "app_id": "5316960", "name": "NullFit", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:28+00:00", "app_id": "5318160", "name": "Cable Management Simulator", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:29+00:00", "app_id": "5321610", "name": "Arcade with Friends", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:31+00:00", "app_id": "5322140", "name": "Tidy Bakery", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:32+00:00", "app_id": "5323560", "name": "Daylight Line", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:34+00:00", "app_id": "5324320", "name": "Puzzle Peace: Cozy Jigsaw Puzzles", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:35+00:00", "app_id": "5324610", "name": "Tile Former", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:37+00:00", "app_id": "5324620", "name": "Four Seasons Store: Tidy Up", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:39+00:00", "app_id": "5324740", "name": "Super Fun: Football", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:40+00:00", "app_id": "5325800", "name": "Voluntary Service", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:42+00:00", "app_id": "5326010", "name": "The Anomaly on Mars", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:44+00:00", "app_id": "5326190", "name": "Immortal Path", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:45+00:00", "app_id": "5326730", "name": "Note&Pad", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:47+00:00", "app_id": "5328510", "name": "Sorry About Your House", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:48+00:00", "app_id": "5329120", "name": "Burnout Runs", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:49+00:00", "app_id": "5329370", "name": "Candy Harvest", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:51+00:00", "app_id": "5330340", "name": "Bunny Coming", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:22:52+00:00", "app_id": "5330390", "name": "VALD in EUROPA", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:00+00:00", "app_id": "5330570", "name": "Hammer and Hoard", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:08+00:00", "app_id": "5331160", "name": "Television Dynasty Manager", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:09+00:00", "app_id": "5331610", "name": "Townfall", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:11+00:00", "app_id": "5331690", "name": "Rocket's Way", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:13+00:00", "app_id": "5332420", "name": "Chat is Cooked", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:14+00:00", "app_id": "5332820", "name": "Kaiju Climber", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:16+00:00", "app_id": "5332880", "name": "CrazyFood", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:17+00:00", "app_id": "5333270", "name": "Silent Trench", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:18+00:00", "app_id": "5334830", "name": "Idle Garden", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:20+00:00", "app_id": "5334910", "name": "Indeterminate", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:21+00:00", "app_id": "5335030", "name": "逃离蔡徐村", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:23+00:00", "app_id": "5337130", "name": "Video Paradise", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:24+00:00", "app_id": "5337840", "name": "ムゲン階段団地編", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:26+00:00", "app_id": "5338380", "name": "Hollywell Holiday : A Mallhark Original", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:27+00:00", "app_id": "5339540", "name": "猫咪小窝", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:29+00:00", "app_id": "5339870", "name": "図書館警察シミュレーター", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:30+00:00", "app_id": "5339970", "name": "Extra Virgin Bedfellows", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:32+00:00", "app_id": "5340270", "name": "Incremental Raccoon Shooter", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:33+00:00", "app_id": "5341000", "name": "Ashnar's Lair", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:35+00:00", "app_id": "5341020", "name": "Arid Frontiers", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:36+00:00", "app_id": "5341070", "name": "The Wrong Way", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:37+00:00", "app_id": "5341350", "name": "つきみぷらねっと - CLASSIC REMASTER -", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:39+00:00", "app_id": "5341870", "name": "Maydan", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:40+00:00", "app_id": "5342920", "name": "SpellWeave", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:42+00:00", "app_id": "5342930", "name": "Dementium II", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:43+00:00", "app_id": "5343210", "name": "CODE RED", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:45+00:00", "app_id": "5343310", "name": "Demon Corp", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:46+00:00", "app_id": "5343420", "name": "Iron & Arrow", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:48+00:00", "app_id": "5343650", "name": "Mile High Club", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:49+00:00", "app_id": "5343820", "name": "Welcome To HillVeil", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:51+00:00", "app_id": "5343990", "name": "Jonah & Franz: A través del Multiverso", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:23:59+00:00", "app_id": "5345520", "name": "Cozy Karaoke Tycoon", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:07+00:00", "app_id": "5345580", "name": "JANO ADVENTURE", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:09+00:00", "app_id": "5350030", "name": "PATROL", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:10+00:00", "app_id": "5350730", "name": "Mogura: The Hidden Mountain", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:12+00:00", "app_id": "5351830", "name": "CHARNEL", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:13+00:00", "app_id": "5352170", "name": "Slitherlink: Line Logic", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:15+00:00", "app_id": "5352190", "name": "Six-Leaf Clover Hunt", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:16+00:00", "app_id": "5352390", "name": "I'M HIM!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:18+00:00", "app_id": "5352720", "name": "MemeticBox", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:19+00:00", "app_id": "5353040", "name": "CastleWright", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:20+00:00", "app_id": "5353390", "name": "Xuanling: Reborn as a Cat in a Harem Sect", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:22+00:00", "app_id": "5353710", "name": "巫师牌《Wizard Cards》", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:23+00:00", "app_id": "5353780", "name": "All You Can Love: Hotel Paradiso", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:25+00:00", "app_id": "5353910", "name": "The Last Tree", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:26+00:00", "app_id": "5354070", "name": "Am I Dreaming?", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:27+00:00", "app_id": "5354720", "name": "Kitty Pile", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:29+00:00", "app_id": "5354830", "name": "DriveDeck", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:30+00:00", "app_id": "5355270", "name": "새벽별 고양이", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:32+00:00", "app_id": "5355990", "name": "中国球王之路", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:34+00:00", "app_id": "5356050", "name": "Die Lucky", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:35+00:00", "app_id": "5357260", "name": "Gangs of Nightglade", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:36+00:00", "app_id": "5357830", "name": "Oddlay", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:38+00:00", "app_id": "5358590", "name": "潮生归港", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:39+00:00", "app_id": "5358610", "name": "Desktop Cozy Cat Tree", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:41+00:00", "app_id": "5358700", "name": "SILO", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:43+00:00", "app_id": "5359560", "name": "Merciless Mines", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:44+00:00", "app_id": "5360120", "name": "Arena Invaders", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:46+00:00", "app_id": "5360170", "name": "Fliegeralarm", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:47+00:00", "app_id": "5360250", "name": "DeskFolders", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:49+00:00", "app_id": "5360340", "name": "STTS", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:50+00:00", "app_id": "5360430", "name": "Radar Shadow", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:51+00:00", "app_id": "5360880", "name": "Entanglement: Our End", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:24:59+00:00", "app_id": "5361010", "name": "Backrooms: The Forgotten Ones", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:07+00:00", "app_id": "5361670", "name": "Dungtilian", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:09+00:00", "app_id": "5362280", "name": "Fungal Field", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:10+00:00", "app_id": "5362300", "name": "東方棄珠録", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:12+00:00", "app_id": "5362420", "name": "Reapers' Tide", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:14+00:00", "app_id": "5362750", "name": "Echo Sequence", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:15+00:00", "app_id": "5362920", "name": "Cell Dominion", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:17+00:00", "app_id": "5363430", "name": "Boing Fight", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:18+00:00", "app_id": "5363980", "name": "Swarm Below", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:20+00:00", "app_id": "5364400", "name": "Catch Command '98", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:21+00:00", "app_id": "5364490", "name": "Oh Sheep! It's UFO", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:23+00:00", "app_id": "5364660", "name": "L Wars: Chi Town", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:24+00:00", "app_id": "5365110", "name": "Base Matter", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:26+00:00", "app_id": "5365310", "name": "Punk Dog Wars MOBA 2D", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:27+00:00", "app_id": "5365330", "name": "Supreme Front", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:29+00:00", "app_id": "5365360", "name": "ColdBurn", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:30+00:00", "app_id": "5365410", "name": "ASTERIS", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:32+00:00", "app_id": "5365450", "name": "BRASS: Hard Contact", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:33+00:00", "app_id": "5365560", "name": "Wanwei Golden Beach", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:35+00:00", "app_id": "5365610", "name": "Taskbar Cat", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:37+00:00", "app_id": "5365800", "name": "Waxpack", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:38+00:00", "app_id": "5366070", "name": "Billy's Physics", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:39+00:00", "app_id": "5366400", "name": "Prism Core", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:41+00:00", "app_id": "5366690", "name": "My Own Roguelike: RPG", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:42+00:00", "app_id": "5366840", "name": "Chronime Puzzle: Horses", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:44+00:00", "app_id": "5366920", "name": "After Troy", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:46+00:00", "app_id": "5367220", "name": "The Debt of Chronos", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:47+00:00", "app_id": "5367650", "name": "Arche PG", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:49+00:00", "app_id": "5367850", "name": "Little Spring", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:50+00:00", "app_id": "5368030", "name": "TINY TIMBER TOWERS", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:52+00:00", "app_id": "5368190", "name": "Sound of Darkness: Escape Room Adventure", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:25:54+00:00", "app_id": "5368450", "name": "Farkle: Tavern Dice", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:01+00:00", "app_id": "5368560", "name": "Oval Office Tidy Up", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:09+00:00", "app_id": "5368910", "name": "BOOMSWEEPER", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:11+00:00", "app_id": "5369580", "name": "Roly-Poly Panda: Desktop Pet", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:13+00:00", "app_id": "5369730", "name": "Karaoke Fails", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:14+00:00", "app_id": "5369850", "name": "BIODIVIDE", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:15+00:00", "app_id": "5370000", "name": "Caçarola", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:17+00:00", "app_id": "5370110", "name": "Druidika", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:18+00:00", "app_id": "5370160", "name": "挂机传奇", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:20+00:00", "app_id": "5370490", "name": "ROOM 307", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:22+00:00", "app_id": "5370830", "name": "Grog & Grudges", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:23+00:00", "app_id": "5371870", "name": "Afterpub", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:25+00:00", "app_id": "5372260", "name": "Realm", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:26+00:00", "app_id": "5372270", "name": "Flux Fall", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:28+00:00", "app_id": "5372540", "name": "Cryptward Online", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:29+00:00", "app_id": "5372560", "name": "Zattrick Manager", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:31+00:00", "app_id": "5372630", "name": "Jacks are Better", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:33+00:00", "app_id": "5372870", "name": "Zero League", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:34+00:00", "app_id": "5373240", "name": "Junk Rocket Party", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:36+00:00", "app_id": "5373490", "name": "破铜烂铁", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:37+00:00", "app_id": "5373530", "name": "Robot Fisher", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:39+00:00", "app_id": "5373770", "name": "Desk Pixie", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:40+00:00", "app_id": "5373990", "name": "Scrap Horizon", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:42+00:00", "app_id": "5374140", "name": "Bullet Factory", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:43+00:00", "app_id": "5374900", "name": "Up the Great Oak", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:44+00:00", "app_id": "5375400", "name": "Orange Braincell", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:46+00:00", "app_id": "5375590", "name": "Monsters, Inn Order!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:47+00:00", "app_id": "5375740", "name": "MOTHERSHIP: The Last Stand", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:48+00:00", "app_id": "5375890", "name": "Sort Them Dice", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:50+00:00", "app_id": "5376930", "name": "Don't Rob My Dungeon", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:51+00:00", "app_id": "5377200", "name": "Chained Pirates Together", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:26:53+00:00", "app_id": "5378110", "name": "One More Lawn", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:01+00:00", "app_id": "5249370", "name": "Cube Speedrunner", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:09+00:00", "app_id": "5249390", "name": "Wood Watch", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:10+00:00", "app_id": "5250180", "name": "Hentai Femboy Cleaner", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:12+00:00", "app_id": "5250400", "name": "Hentai Femboy Housekeeper", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:13+00:00", "app_id": "5250710", "name": "Holiver Idle", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:15+00:00", "app_id": "5250840", "name": "Ninewrought: Nine Men's Morris", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:16+00:00", "app_id": "5251190", "name": "NEKOGAERI", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:18+00:00", "app_id": "5251700", "name": "Sweet Pet 2", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:20+00:00", "app_id": "5252040", "name": "15日僵尸幸存者", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:21+00:00", "app_id": "5043660", "name": "DriveGear", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:23+00:00", "app_id": "5044700", "name": "Hentai Tales: The Perfect Wife's Log", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:24+00:00", "app_id": "5044800", "name": "Leeway", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:26+00:00", "app_id": "5045260", "name": "Summer of Singing Insects", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:28+00:00", "app_id": "5045680", "name": "Not Now, Aliens!", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
+{"timestamp": "2026-12-19T21:27:29+00:00", "app_id": "5045860", "name": "ARENA UNLEASHED", "phase": "awaiting_release", "total_reviews": 0, "review_score": null, "passed_gate": false}
