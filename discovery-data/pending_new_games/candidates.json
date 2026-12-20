@@ -1,0 +1,240 @@
+[
+  {
+    "id": "5478190",
+    "itadId": "01a1aee8-5dbd-736d-863f-435610ba4afc",
+    "title": "DeCube",
+    "storeUrl": "https://store.steampowered.com/app/5478190/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/bcb86f504625989ca4fa7b9fe34f2cdc6436e9b1/capsule_616x353.jpg?t=1797477483",
+    "movies": [
+      {
+        "id": 257543454,
+        "name": "Release Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257543454/da0b1a3fdc98dbf6be99cdfd92daeda2232ef7a8/movie_600x337.jpg?t=1796695780",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5478190/591773067/1d27db4f4ed46c0d1025a0f1a051a6af403ae97b/1796695376/hls_264_master.m3u8?t=1796695780",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5478190/591773067/1d27db4f4ed46c0d1025a0f1a051a6af403ae97b/1796695376/dash_h264.mpd?t=1796695780"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 539,
+        "regular": 599,
+        "cut": 10,
+        "storeLow": 539
+      },
+      "US": {
+        "price": 5.39,
+        "regular": 5.99,
+        "cut": 10,
+        "storeLow": 5.39
+      },
+      "EU": {
+        "price": 4.94,
+        "regular": 5.49,
+        "cut": 10,
+        "storeLow": 4.94
+      }
+    },
+    "genres": [
+      "Indie",
+      "Simulation"
+    ],
+    "tags": [
+      "incremental",
+      "Mining",
+      "Idler"
+    ],
+    "releaseDate": "2026-12-11",
+    "developers": [
+      "BiteMe Games"
+    ],
+    "publishers": [
+      "BiteMe Games"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": true,
+      "linux": false
+    },
+    "supportedLanguages": "English, French, German, Spanish - Spain, Dutch, Indonesian, Japanese, Korean, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Latin America, Turkish, Thai, Traditional Chinese, Ukrainian, Italian, Czech"
+  },
+  {
+    "id": "5529210",
+    "itadId": "01a1b197-0812-73d1-9351-62b6b4016b33",
+    "title": "Auto Mechanic Tidy Up",
+    "storeUrl": "https://store.steampowered.com/app/5529210/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529210/758a00291759f19d1e7bb49abfe10071a38fd804/capsule_616x353.jpg?t=1796420026",
+    "movies": [
+      {
+        "id": 257500651,
+        "name": "Gameplay",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257500651/51cad776bf1bc3e075959b9e86e60e473bd4d69f/movie_600x337.jpg?t=1794331532",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5529210/1645791844/a31dd68b4ae3412b3b9b9fb653599aef8b305f45/1794326331/hls_264_master.m3u8?t=1794331532",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5529210/1645791844/a31dd68b4ae3412b3b9b9fb653599aef8b305f45/1794326331/dash_h264.mpd?t=1794331532"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 705,
+        "regular": 705,
+        "cut": 0,
+        "storeLow": 564
+      },
+      "US": {
+        "price": 4.99,
+        "regular": 4.99,
+        "cut": 0,
+        "storeLow": 3.99
+      },
+      "EU": {
+        "price": 4.89,
+        "regular": 4.89,
+        "cut": 0,
+        "storeLow": 3.91
+      }
+    },
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "tags": [
+      "Simulation",
+      "Cleaning",
+      "Collectathon"
+    ],
+    "releaseDate": "2026-11-26",
+    "developers": [
+      "Tovarishch Games"
+    ],
+    "publishers": [
+      "PlayWay S.A."
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English, French, Italian, German, Spanish - Spain, Spanish - Latin America, Traditional Chinese, Simplified Chinese, Korean, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Turkish, Japanese"
+  },
+  {
+    "id": "5531790",
+    "itadId": "01a1aecc-fe7a-72bc-ad5c-13fc33aaa84c",
+    "title": "Desert Cleaner",
+    "storeUrl": "https://store.steampowered.com/app/5531790/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/786888aae06ffb742548873588ccc1c42092a5c8/capsule_616x353.jpg?t=1797282759",
+    "movies": [
+      {
+        "id": 257541249,
+        "name": "Trailer 2: Treasures, Glizdor and New Game+",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257541249/be03e5915e7fbe6140e49b9b8bd3e5822f897dfc/movie_600x337.jpg?t=1796602426",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5531790/1066411383/5d3ce4f1136c1ed2a7a1685dd114bb844ec84bf1/1796599944/hls_264_master.m3u8?t=1796602426",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5531790/1066411383/5d3ce4f1136c1ed2a7a1685dd114bb844ec84bf1/1796599944/dash_h264.mpd?t=1796602426"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 699,
+        "regular": 699,
+        "cut": 0,
+        "storeLow": 419
+      },
+      "US": {
+        "price": 4.99,
+        "regular": 4.99,
+        "cut": 0,
+        "storeLow": 2.99
+      },
+      "EU": {
+        "price": 4.89,
+        "regular": 4.89,
+        "cut": 0,
+        "storeLow": 2.93
+      }
+    },
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "tags": [
+      "incremental",
+      "Casual",
+      "Mining"
+    ],
+    "releaseDate": "2026-11-20",
+    "developers": [
+      "Zaaif Games Studio"
+    ],
+    "publishers": [
+      "Zaaif Games Studio"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": true,
+      "linux": true
+    },
+    "supportedLanguages": "English, Polish, French, Italian, German, Spanish - Spain, Traditional Chinese, Simplified Chinese, Spanish - Latin America, Japanese, Korean, Portuguese - Brazil, Russian, Turkish, Ukrainian"
+  },
+  {
+    "id": "5537490",
+    "itadId": "01a1b257-407c-71d7-a1b7-c4c41a8daa30",
+    "title": "Darts Player Simulator",
+    "storeUrl": "https://store.steampowered.com/app/5537490/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537490/f84e8e374c1d1fdbd488456665b36bf02806d34d/capsule_616x353.jpg?t=1795435365",
+    "movies": [
+      {
+        "id": 257490119,
+        "name": "Darts Player Simulator Intro",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257490119/1f0421c23647e36b1299b35aa60e6989cbc438f5/movie_600x337.jpg?t=1793993171",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5537490/317453037/f0d21eb3e44c980ca7c9b377bef3637b48656542/1793715897/hls_264_master.m3u8?t=1793993171",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5537490/317453037/f0d21eb3e44c980ca7c9b377bef3637b48656542/1793715897/dash_h264.mpd?t=1793993171"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 2800,
+        "regular": 2800,
+        "cut": 0,
+        "storeLow": 2520
+      },
+      "US": {
+        "price": 19.99,
+        "regular": 19.99,
+        "cut": 0,
+        "storeLow": 17.99
+      },
+      "EU": {
+        "price": 18.99,
+        "regular": 18.99,
+        "cut": 0,
+        "storeLow": 17.09
+      }
+    },
+    "genres": [
+      "Simulation",
+      "Sports"
+    ],
+    "tags": [
+      "Simulation",
+      "Life Sim",
+      "Sports"
+    ],
+    "releaseDate": "2026-11-22",
+    "developers": [
+      "Aaron Clifford"
+    ],
+    "publishers": [
+      "Aaron Clifford"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English"
+  }
+]
