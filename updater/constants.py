@@ -61,6 +61,10 @@ SCORE_CANDIDATE_THRESHOLD = 60
 USER_AGENT_STEAM = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
 USER_AGENT_ITAD = 'Mozilla/5.0'
 
+# HTTP timeout in seconds (connect, read). Without one, a connection dropped
+# during machine sleep can block the batch forever.
+REQUEST_TIMEOUT = (10, 60)
+
 # Temporary file paths
 TEMP_DIR = '/tmp'
 TEMP_ID_MAP_FILE = 'id-map.json'
@@ -76,6 +80,8 @@ PROCESSED_IDS_FILE = 'updater/data/batch/processed_ids.txt'
 MAPPING_RESULT_FILE = 'updater/data/batch/mapping_result.txt'
 BATCH_LOCK_FILE = 'updater/data/batch/batch_in_progress.lock'
 CHECKPOINT_INTERVAL = 100
+DIFFERENTIAL_PROGRESS_FILE = 'updater/data/batch/differential_progress.jsonl'
+DIFFERENTIAL_PROGRESS_MAX_AGE_HOURS = 72  # older progress is discarded (prices go stale)
 
 # Steam Web API (IStoreService) - new-game discovery
 STEAM_APPLIST_URL = 'https://api.steampowered.com/IStoreService/GetAppList/v1/'

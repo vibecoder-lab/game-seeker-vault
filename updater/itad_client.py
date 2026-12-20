@@ -9,7 +9,7 @@ import logging
 import time
 import random
 import re
-from constants import REGIONS, USER_AGENT_ITAD
+from constants import REGIONS, USER_AGENT_ITAD, REQUEST_TIMEOUT
 
 logger = logging.getLogger(__name__)
 
@@ -33,6 +33,8 @@ class ITADClient:
         Returns:
             Response object, or None if all retries fail
         """
+        kwargs.setdefault('timeout', REQUEST_TIMEOUT)
+
         for attempt in range(max_retries):
             try:
                 if method == 'post':
@@ -421,7 +423,7 @@ class ITADClient:
                 'id': itad_id
             }
 
-            response = self.session.get(api_url, params=params)
+            response = self.session.get(api_url, params=params, timeout=REQUEST_TIMEOUT)
             response.raise_for_status()
 
             data = response.json()

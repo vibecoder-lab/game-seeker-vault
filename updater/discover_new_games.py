@@ -189,7 +189,7 @@ def check_review_gate(app_id, session, min_reviews=DISCOVERY_MIN_REVIEWS, max_re
     Returns:
         tuple: (passes: bool, review_score: str | None, total_reviews: int)
     """
-    url = f"https://store.steampowered.com/appreviews/{app_id}?json=1&purchase_type=all&language=all"
+    url = f"https://store.steampowered.com/ajaxappreviews/{app_id}?json=1&purchase_type=all&language=all"
 
     for attempt in range(max_retries):
         try:
