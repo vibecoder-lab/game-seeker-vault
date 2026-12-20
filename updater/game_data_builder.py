@@ -16,6 +16,7 @@ from steam_client import SteamClient
 from steam_catalog import SteamCatalogClient
 from itad_client import ITADClient
 from kv_helper import KVHelper
+from differential_progress import DifferentialProgress
 from constants import (
     EXCLUDE_KEYWORDS,
     KEEP_EDITIONS,
@@ -490,6 +491,9 @@ class GameDataBuilder:
         existing_games = kv_helper.get_games_data()
         logger.info(f"Existing games-data: {len(existing_games)} items")
 
+        # Progress of an interrupted run (not used with --limit, which is for testing)
+        progress = DifferentialProgress(existing_games, regions, enabled=limit is None)
+
         # Phase 1: Fetch ITAD deal data for all games and compare prices
         logger.info("Phase 1: Fetching ITAD deal data for all games...")
         all_app_ids = [item['id'] for item in id_map]
@@ -643,6 +647,13 @@ class GameDataBuilder:
         if games_needing_steam_comparison:
             logger.info(f"Phase 1.5: Comparing Steam API data for {len(games_needing_steam_comparison)} noItadData games...")
             for i, app_id in enumerate(games_needing_steam_comparison, 1):
+                if app_id in progress.compared:
+                    if progress.compared[app_id]:
+                        games_to_update.append((app_id, id_map_dict.get(app_id)))
+                    else:
+                        games_no_change.append(app_id)
+                    continue
+
                 logger.info(f"[{i}/{len(games_needing_steam_comparison)}] Fetching Steam data for App ID: {app_id}...")
 
                 # Fetch Steam Basic API
@@ -670,6 +681,7 @@ class GameDataBuilder:
                     games_to_update.append((app_id, itad_id))
                 else:
                     games_no_change.append(app_id)
+                progress.save_compared(app_id, steam_current != kv_price)
 
             logger.info(f"Phase 1.5 complete: {len([g for g in games_to_update if g[0] in games_needing_steam_comparison])} noItadData games need update")
 
@@ -693,6 +705,15 @@ class GameDataBuilder:
         # For games with changes: fetch Steam Basic API + Review API
         logger.info(f"  → Fetching Steam data for {len(games_to_update)} changed games...")
         for i, (app_id, itad_id) in enumerate(games_to_update, 1):
+            saved_game = progress.updated.get(app_id)
+            if saved_game:
+                rebuilt_games.append(saved_game)
+                if saved_game['deal'].get(first_region, {}).get('noItadData') and app_id not in games_without_itad:
+                    games_without_itad.append(app_id)
+                if saved_game.get('imageUrl') not in (None, '', '-') and 'capsule_616x353' not in saved_game['imageUrl']:
+                    games_with_image_fallback.append(app_id)
+                continue
+
             logger.info(f"[{i}/{len(games_to_update)}] Fetching Steam data for App ID: {app_id}...")
 
             # Fetch Steam Basic API (includes price, genres, languages, etc.)
@@ -750,6 +771,12 @@ class GameDataBuilder:
             # Build game data using common method
             new_game = self._build_game_data_from_steam(app_id, basic_data, itad_id, itad_deal_dict, tags)
 
+            # Keep the existing review score if this run could not fetch one
+            if not basic_data.get('reviewScore'):
+                existing_score = existing_games_dict.get(app_id, {}).get('reviewScore')
+                if existing_score:
+                    new_game['reviewScore'] = existing_score
+
             # Check if image URL conversion failed (using fallback)
             # If imageUrl doesn't contain 'capsule_616x353', it's using fallback
             image_url = new_game.get('imageUrl', '')
@@ -757,8 +784,11 @@ class GameDataBuilder:
                 games_with_image_fallback.append(app_id)
 
             rebuilt_games.append(new_game)
+            progress.save_updated(app_id, new_game)
             logger.info(f"  ✓ Updated successfully (App ID: {app_id})")
 
+        # The file itself is deleted by main.py once the results are saved
+        progress.close()
         logger.info(f"Phase 2 complete: {len(rebuilt_games)} total games ({len(games_no_change)} unchanged + {len(games_to_update) - len(failed_games)} updated)")
 
         if games_with_image_fallback:

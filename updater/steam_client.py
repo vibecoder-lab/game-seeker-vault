@@ -10,7 +10,7 @@ import random
 import logging
 import re
 from datetime import datetime
-from constants import REGIONS, USER_AGENT_STEAM
+from constants import REGIONS, USER_AGENT_STEAM, REQUEST_TIMEOUT
 
 logger = logging.getLogger(__name__)
 
@@ -33,6 +33,8 @@ class SteamClient:
         Returns:
             Response object, or None if all retries fail
         """
+        kwargs.setdefault('timeout', REQUEST_TIMEOUT)
+
         for attempt in range(max_retries):
             try:
                 if method == 'post':
@@ -476,7 +478,8 @@ class SteamClient:
     def _extract_review_score(self, app_id):
         """Get review score"""
         try:
-            review_url = f"https://store.steampowered.com/appreviews/{app_id}?json=1&purchase_type=all&language=all"
+            # /appreviews/ now redirects to the store top page (HTML) instead of returning JSON
+            review_url = f"https://store.steampowered.com/ajaxappreviews/{app_id}?json=1&purchase_type=all&language=all"
             response = self._request_with_retry(review_url)
 
             if not response:

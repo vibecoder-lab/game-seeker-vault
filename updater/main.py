@@ -83,6 +83,7 @@ from datetime import datetime
 from game_data_builder import GameDataBuilder
 from kv_helper import KVHelper
 from constants import DEFAULT_REGIONS, BATCH_LOCK_FILE
+from differential_progress import clear_progress
 from extract_games import extract_command, GameExtractor
 from discover_new_games import discover_command, force_include_command, backfill_awaiting_release_command
 from apply_pending_games import apply_command
@@ -255,6 +256,8 @@ def save_and_backup(rebuilt_games, failed_games, id_map, newly_added_games, new_
             # Save games-data
             # In append mode (new_only=True), preserve existing timestamp
             kv_helper.put_games_data(rebuilt_games, preserve_timestamp=new_only)
+            if not new_only:
+                clear_progress()
 
             # In local file mode, also create backup
             if kv_helper.is_local_mode():
