@@ -1,0 +1,587 @@
+[
+  {
+    "id": "5375170",
+    "itadId": "01a11bec-2382-717e-8e22-ac46c5e9e841",
+    "title": "My Dirty Little Lake",
+    "storeUrl": "https://store.steampowered.com/app/5375170/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375170/0c883a8b0c9a547b47af566ab1d5a5c278a479a6/capsule_616x353.jpg?t=1797287474",
+    "movies": [
+      {
+        "id": 257445570,
+        "name": "Gameplay Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257445570/ca34980dd3fbb35ef2ab16a7e887c7b090dc55a2/movie_600x337.jpg?t=1792176359",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5375170/1480192200/a37b143752c478944dc7f2302059c861275032b9/1792175999/hls_264_master.m3u8?t=1792176359",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5375170/1480192200/a37b143752c478944dc7f2302059c861275032b9/1792175999/dash_h264.mpd?t=1792176359"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 480,
+        "regular": 600,
+        "cut": 20,
+        "storeLow": 480
+      },
+      "US": {
+        "price": 3.99,
+        "regular": 4.99,
+        "cut": 20,
+        "storeLow": 3.99
+      },
+      "EU": {
+        "price": 3.99,
+        "regular": 4.99,
+        "cut": 20,
+        "storeLow": 3.99
+      }
+    },
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "tags": [
+      "Cleaning",
+      "Decorating",
+      "Relaxing"
+    ],
+    "releaseDate": "2026-11-16",
+    "developers": [
+      "Modern Daedalus Studio"
+    ],
+    "publishers": [
+      "Modern Daedalus Studio"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English<strong>*</strong>, French<strong>*</strong>, German<strong>*</strong>, Spanish - Spain<strong>*</strong>, Japanese<strong>*</strong>, Korean<strong>*</strong>, Portuguese - Brazil<strong>*</strong>, Simplified Chinese<strong>*</strong><br><strong>*</strong>languages with full audio support"
+  },
+  {
+    "id": "4581880",
+    "itadId": "01a0ac73-3f93-7263-9f6e-5661a3336251",
+    "title": "No exceptions",
+    "storeUrl": "https://store.steampowered.com/app/4581880/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4581880/6469b1448486a2e9b91b62577837c657fe074c8a/capsule_616x353.jpg?t=1794802543",
+    "movies": [
+      {
+        "id": 257507989,
+        "name": "Teaser Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257507989/ee5c315548f3f73f7243c50147e4c5735781f3e3/movie_600x337.jpg?t=1794800446",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/4581880/244015239/0ebe48b91e27db3fbe29e3045e41d01d8f5b4bb1/1794800033/hls_264_master.m3u8?t=1794800446",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4581880/244015239/0ebe48b91e27db3fbe29e3045e41d01d8f5b4bb1/1794800033/dash_h264.mpd?t=1794800446"
+      },
+      {
+        "id": 257425688,
+        "name": "絶対遵守PV",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257425688/675c37c81bcf1e144ef5f57a44880815e3ba97dd/movie_600x337.jpg?t=1789599113",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/4581880/669892064/037e1d6d48ad456b5103a6812729f0286662a453/1789511061/hls_264_master.m3u8?t=1789599113",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4581880/669892064/037e1d6d48ad456b5103a6812729f0286662a453/1789511061/dash_h264.mpd?t=1789599113"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 336.0,
+        "regular": 480.0,
+        "cut": 30,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "US": {
+        "price": 2.05,
+        "regular": 2.93,
+        "cut": 30,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "EU": {
+        "price": 1.75,
+        "regular": 2.5,
+        "cut": 30,
+        "storeLow": "-",
+        "noItadData": true
+      }
+    },
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "tags": [
+      "Action",
+      "Walking Simulator",
+      "Puzzle"
+    ],
+    "releaseDate": "2026-10-16",
+    "developers": [
+      "ConnectedShadowGames"
+    ],
+    "publishers": [
+      "ConnectedShadowGames"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English, Japanese<strong>*</strong>, French, Italian, German, Spanish - Spain, Arabic, Indonesian, Ukrainian, Dutch, Greek, Swedish, Spanish - Latin America, Thai, Czech, Danish, Turkish, Norwegian, Hungarian, Finnish, Bulgarian, Vietnamese, Portuguese - Brazil, Portuguese - Portugal, Polish, Malay, Romanian, Russian, Simplified Chinese, Traditional Chinese, Korean, Icelandic, Irish, Azerbaijani, Assamese, Afrikaans, Amharic, Albanian, Armenian, Igbo, Uyghur, Welsh, Wolof, Uzbek, Urdu, Estonian, Odia, Kazakh, Catalan, Kannada, Galician, K'iche', Kyrgyz, Khmer, Croatian, Gujarati, Quechua, Xhosa, Konkani, Sindhi, Sinhala, Georgian, Scots, Slovak, Slovenian, Swahili, Zulu, Serbian, Sotho, Sorani, Tajik, Tatar, Tamil, Dari, Cherokee, Tswana, Tigrinya, Telugu, Turkmen, Nepali, Hausa, Basque, Valencian, Punjabi (Gurmukhi), Punjabi (Shahmukhi), Hindi, Filipino, Hebrew, Belarusian, Bangla, Persian, Bosnian, Maori, Macedonian, Malayalam, Marathi, Maltese, Mongolian, Yoruba, Latvian, Lithuanian, Luxembourgish, Kinyarwanda<br><strong>*</strong>languages with full audio support"
+  },
+  {
+    "id": "4628830",
+    "itadId": "01a0b29e-8825-708f-9f33-4b00809242f7",
+    "title": "Heroine's Battle Arena: The Colosseum of Humiliation",
+    "storeUrl": "https://store.steampowered.com/app/4628830/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628830/5a4f892c176ad1c7aeca16ca59d6e57e55ad6266/header.jpg?t=1794561541",
+    "movies": [
+      {
+        "id": 257401250,
+        "name": "TRAILER_EN",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257401250/340a03b30ff5ad3c7a83552745e2cd7bdd3cb74a/movie_600x337.jpg?t=1789702842",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/4628830/1099676523/6b826374991c3f8ca7ac45ece36745bcbbaed849/1786953032/hls_264_master.m3u8?t=1789702842",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4628830/1099676523/6b826374991c3f8ca7ac45ece36745bcbbaed849/1786953032/dash_h264.mpd?t=1789702842"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 1530,
+        "regular": 1700,
+        "cut": 10,
+        "storeLow": 1530
+      },
+      "US": {
+        "price": 11.69,
+        "regular": 12.99,
+        "cut": 10,
+        "storeLow": 11.69
+      },
+      "EU": {
+        "price": 12.14,
+        "regular": 13.49,
+        "cut": 10,
+        "storeLow": 12.14
+      }
+    },
+    "genres": [
+      "Action",
+      "Strategy"
+    ],
+    "tags": [
+      "Action",
+      "Strategy",
+      "Sexual Content"
+    ],
+    "releaseDate": "2026-11-13",
+    "developers": [
+      "Untrance"
+    ],
+    "publishers": [
+      "Tensei Games"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "Japanese<strong>*</strong>, English, Korean, Simplified Chinese, Traditional Chinese<br><strong>*</strong>languages with full audio support"
+  },
+  {
+    "id": "4676660",
+    "itadId": "01a0b37a-3779-70a8-8193-9f591ad72f9a",
+    "title": "Return to Campus II: Billionaire Heir Goes to School",
+    "storeUrl": "https://store.steampowered.com/app/4676660/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676660/13abee6a4c8739f16f8efa6bf999491ebdbd5a9c/capsule_616x353.jpg?t=1797623753",
+    "movies": [
+      {
+        "id": 257488487,
+        "name": "pv",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257488487/221f4225315565bd9747705dc8539ff4ddf598af/movie_600x337.jpg?t=1793606889",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/4676660/304885892/2a6a5160b10e511a09586174058bc064c3f8e13a/1793595836/hls_264_master.m3u8?t=1793606889",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4676660/304885892/2a6a5160b10e511a09586174058bc064c3f8e13a/1793595836/dash_h264.mpd?t=1793606889"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-"
+      },
+      "US": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "EU": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-"
+      }
+    },
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Free To Play"
+    ],
+    "tags": [
+      "Simulation",
+      "Open World",
+      "Online Co-Op"
+    ],
+    "releaseDate": "2026-12-04",
+    "developers": [
+      "聂宇星"
+    ],
+    "publishers": [
+      "聂宇星"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English, Simplified Chinese<strong>*</strong>, French, German, Spanish - Spain, Russian, Japanese, Traditional Chinese, Portuguese - Brazil, Portuguese - Portugal, Spanish - Latin America, Korean, Italian, Danish, Ukrainian, Bulgarian, Hungarian, Indonesian, Turkish, Greek, Norwegian, Czech, Polish, Thai, Swedish, Romanian, Finnish, Dutch, Vietnamese, Arabic, Malay<br><strong>*</strong>languages with full audio support"
+  },
+  {
+    "id": "5136710",
+    "itadId": "01a0ac73-3f8f-71d6-b521-06d5c2395109",
+    "title": "Goblin Smasher",
+    "storeUrl": "https://store.steampowered.com/app/5136710/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5136710/60c0ac093a7992118fff5976888a13fccb71e99b/capsule_616x353.jpg?t=1797859948",
+    "movies": [
+      {
+        "id": 257531116,
+        "name": "Gameplay Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257531116/4911b3b0b6ab8e467f06b26de51637bfb81496b7/movie_600x337.jpg?t=1796112009",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5136710/1718076354/36e00d22d5d8c947abec373495de57ca0c39f512/1796083664/hls_264_master.m3u8?t=1796112009",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5136710/1718076354/36e00d22d5d8c947abec373495de57ca0c39f512/1796083664/dash_h264.mpd?t=1796112009"
+      },
+      {
+        "id": 257466778,
+        "name": "Announcement Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257466778/ba1e76301a23e1e9547c3a10307430ace0f2ab77/movie_600x337.jpg?t=1796112010",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5136710/1060466428/7ee099fab1c34d5c9de617c52a73682f466d4e6c/1796111505/hls_264_master.m3u8?t=1796112010",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5136710/1060466428/7ee099fab1c34d5c9de617c52a73682f466d4e6c/1796111505/dash_h264.mpd?t=1796112010"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 705,
+        "regular": 705,
+        "cut": 0,
+        "storeLow": 564
+      },
+      "US": {
+        "price": 4.99,
+        "regular": 4.99,
+        "cut": 0,
+        "storeLow": 3.99
+      },
+      "EU": {
+        "price": 4.89,
+        "regular": 4.89,
+        "cut": 0,
+        "storeLow": 3.91
+      }
+    },
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "tags": [
+      "incremental",
+      "Idler",
+      "Casual"
+    ],
+    "releaseDate": "2026-12-14",
+    "developers": [
+      "MONADRA"
+    ],
+    "publishers": [
+      "MONADRA"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": true,
+      "linux": false
+    },
+    "supportedLanguages": "English, French, Italian, German, Spanish - Spain, Portuguese - Brazil, Spanish - Latin America, Portuguese - Portugal, Russian, Turkish, Ukrainian, Arabic, Simplified Chinese, Bulgarian, Danish, Indonesian, Dutch, Finnish, Traditional Chinese, Japanese, Korean, Polish, Hungarian, Norwegian, Romanian, Thai, Vietnamese, Greek, Czech, Swedish"
+  },
+  {
+    "id": "5159730",
+    "itadId": "01a0afe2-2fa2-702f-9fdc-15869421c6c2",
+    "title": "Touhou Garden of the Yukkuri",
+    "storeUrl": "https://store.steampowered.com/app/5159730/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159730/e9bd431b61fb0b39fee5692cbbf6124db8c7c3a7/capsule_616x353.jpg?t=1791545460",
+    "movies": [
+      {
+        "id": 257419290,
+        "name": "Gameplay clips",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257419290/b3f64ca5474235acecfe85de64484937fbf1e591/movie_600x337.jpg?t=1789656738",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5159730/1970225439/218d703029c85e2e20ecdfa93799b63a48a18107/1788809258/hls_264_master.m3u8?t=1789656738",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5159730/1970225439/218d703029c85e2e20ecdfa93799b63a48a18107/1788809258/dash_h264.mpd?t=1789656738"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "US": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "EU": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      }
+    },
+    "genres": [
+      "Casual",
+      "Simulation",
+      "Free To Play"
+    ],
+    "tags": [
+      "Creature Collector",
+      "Sandbox",
+      "Life Sim"
+    ],
+    "releaseDate": "2026-10-09",
+    "developers": [
+      "Bar Holographic Otaku"
+    ],
+    "publishers": [
+      "Bar Holographic Otaku",
+      "东游鉴"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English, Japanese, Simplified Chinese"
+  },
+  {
+    "id": "5179280",
+    "itadId": "01a0ad6a-65f4-722f-bcf6-ca4c6cde9e28",
+    "title": "Goddess Cultivation: Idle RPG",
+    "storeUrl": "https://store.steampowered.com/app/5179280/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5179280/b560a718f118efa8975fc846872b3e653aca12dc/capsule_616x353.jpg?t=1793929859",
+    "movies": [
+      {
+        "id": 257472867,
+        "name": "PV",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257472867/b1ce7416dc73583f542a0b074e2afea95369ba59/movie_600x337.jpg?t=1792600343",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5179280/225153969/a78b68d7ad3949bde613c4ca21191cebcfe30844/1792599877/hls_264_master.m3u8?t=1792600343",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5179280/225153969/a78b68d7ad3949bde613c4ca21191cebcfe30844/1792599877/dash_h264.mpd?t=1792600343"
+      },
+      {
+        "id": 257417929,
+        "name": "实机试玩",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257417929/3b030a6fe7334dce403234c56d4540c56f5aae3a/movie_600x337.jpg?t=1789615274",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5179280/1405443909/ce4014868ca4bbf9814564063ea300625803ee67/1788627458/hls_264_master.m3u8?t=1789615274",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5179280/1405443909/ce4014868ca4bbf9814564063ea300625803ee67/1788627458/dash_h264.mpd?t=1789615274"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "US": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "EU": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-"
+      }
+    },
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Strategy",
+      "Free To Play"
+    ],
+    "tags": [
+      "Adventure",
+      "Dating Sim",
+      "JRPG"
+    ],
+    "releaseDate": "2026-11-05",
+    "developers": [
+      "女神养成工作室"
+    ],
+    "publishers": [
+      "女神养成工作室"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": true,
+      "linux": false
+    },
+    "supportedLanguages": "Simplified Chinese, English<strong>*</strong>, Japanese<strong>*</strong>, Traditional Chinese, Korean, Vietnamese<br><strong>*</strong>languages with full audio support"
+  },
+  {
+    "id": "5180060",
+    "itadId": "01a0a956-a09c-729e-8d37-4459e0ebfef8",
+    "title": "IS THIS FEMBOY TAKEN⁉️",
+    "storeUrl": "https://store.steampowered.com/app/5180060/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180060/4ae0cd6d083aec01eb862c4553690f0a5e19788f/header.jpg?t=1797883205",
+    "movies": [
+      {
+        "id": 257520543,
+        "name": "Femboy1",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257520543/3e21cf5e0749fe2c5a24b62708b0b9979514adda/movie_600x337.jpg?t=1796482347",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5180060/1359886206/5debe471d5ae9fca0d6f89275a44b73463ad7901/1795515636/hls_264_master.m3u8?t=1796482347",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5180060/1359886206/5debe471d5ae9fca0d6f89275a44b73463ad7901/1795515636/dash_h264.mpd?t=1796482347"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 2434,
+        "regular": 2434,
+        "cut": 0,
+        "storeLow": 1460
+      },
+      "US": {
+        "price": 14.99,
+        "regular": 14.99,
+        "cut": 0,
+        "storeLow": 8.99
+      },
+      "EU": {
+        "price": 13.99,
+        "regular": 13.99,
+        "cut": 0,
+        "storeLow": 8.39
+      }
+    },
+    "genres": [
+      "Adventure",
+      "Casual",
+      "RPG",
+      "Simulation"
+    ],
+    "tags": [
+      "Sexual Content",
+      "Nudity",
+      "LGBTQ+"
+    ],
+    "releaseDate": "2026-12-05",
+    "developers": [
+      "Lewd Star"
+    ],
+    "publishers": [
+      "Lewd Star"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": true,
+      "linux": true
+    },
+    "supportedLanguages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Bulgarian, Czech, Danish, Dutch, Finnish, Greek, Hungarian, Indonesian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese - Brazil, Portuguese - Portugal, Romanian, Simplified Chinese, Spanish - Latin America, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese<br><strong>*</strong>languages with full audio support"
+  },
+  {
+    "id": "5188230",
+    "itadId": "01a0b05e-178d-71bc-8eea-ba004b241b4d",
+    "title": "Ashram Online",
+    "storeUrl": "https://store.steampowered.com/app/5188230/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188230/b60bccbf935c87e8744f67d23cd8d37748c3c72e/capsule_616x353.jpg?t=1797819925",
+    "movies": [
+      {
+        "id": 257423056,
+        "name": "AshramOnline Gameplay Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257423056/45df465c7c04913d59f0862ff6a05c7160687716/movie_600x337.jpg?t=1790053897",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5188230/2006662914/8703d404041a970f96c190e785ce428c791fb2dc/1790052660/hls_264_master.m3u8?t=1790053897",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5188230/2006662914/8703d404041a970f96c190e785ce428c791fb2dc/1790052660/dash_h264.mpd?t=1790053897"
+      },
+      {
+        "id": 257410696,
+        "name": "Ashram Cinematic",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257410696/3da59dacf1a3272aebdc97acf3a75c513052cce5/movie_600x337.jpg?t=1789664538",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5188230/420327670/6d5ede1871443184ddcd91885ed2159f065f4841/1787878313/hls_264_master.m3u8?t=1789664538",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5188230/420327670/6d5ede1871443184ddcd91885ed2159f065f4841/1787878313/dash_h264.mpd?t=1789664538"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 1620.0,
+        "regular": 1620.0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "US": {
+        "price": 9.99,
+        "regular": 9.99,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "EU": {
+        "price": 9.69,
+        "regular": 9.69,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      }
+    },
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Massively Multiplayer",
+      "RPG",
+      "Early Access"
+    ],
+    "tags": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "releaseDate": "2026-12-01",
+    "developers": [
+      "llBooM"
+    ],
+    "publishers": [
+      "Brainsoft Games"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English<strong>*</strong>, Spanish - Latin America, Portuguese - Portugal, French<strong>*</strong>, German<strong>*</strong>, Spanish - Spain<strong>*</strong>, Portuguese - Brazil<strong>*</strong>, Russian<strong>*</strong>, Simplified Chinese<strong>*</strong><br><strong>*</strong>languages with full audio support"
+  }
+]
