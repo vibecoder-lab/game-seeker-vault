@@ -1,0 +1,206 @@
+[
+  {
+    "id": "4817620",
+    "itadId": "01a119b9-1c0b-732c-acea-0c57af16e091",
+    "title": "One Way Tickets",
+    "storeUrl": "https://store.steampowered.com/app/4817620/",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4817620/37fc30b33c115394c253a94023f258f2d9b1b0ab/capsule_616x353.jpg?t=1793790793",
+    "movies": [
+      {
+        "id": 257491181,
+        "name": "1st Trailer EN",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257491181/7a11d56fdec8ba4963709a19b7ca39ab572fae1b/movie_600x337.jpg?t=1793790792",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/4817620/1925046213/2d36447c9b1f2c699d1682645e245e35fce2ddbb/1793777639/hls_264_master.m3u8?t=1793790792",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4817620/1925046213/2d36447c9b1f2c699d1682645e245e35fce2ddbb/1793777639/dash_h264.mpd?t=1793790792"
+      },
+      {
+        "id": 257432666,
+        "name": "1st Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257432666/a2088331981b1ee3c515b22db28fcf335a0aba7a/movie_600x337.jpg?t=1791432315",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/4817620/1116121279/8347e0a6df8251eb7cc5463a7f251e89c9eecd3e/1790162523/hls_264_master.m3u8?t=1791432315",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4817620/1116121279/8347e0a6df8251eb7cc5463a7f251e89c9eecd3e/1790162523/dash_h264.mpd?t=1791432315"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 1800.0,
+        "regular": 2250.0,
+        "cut": 20,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "US": {
+        "price": 14.39,
+        "regular": 17.99,
+        "cut": 20,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "EU": {
+        "price": 14.6,
+        "regular": 18.25,
+        "cut": 20,
+        "storeLow": "-",
+        "noItadData": true
+      }
+    },
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Racing",
+      "Early Access"
+    ],
+    "tags": [
+      "Adventure",
+      "Side Scroller",
+      "Roguelite"
+    ],
+    "releaseDate": "2026-10-22",
+    "developers": [
+      "Future Tech."
+    ],
+    "publishers": [
+      "Future Tech."
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English, Simplified Chinese, Traditional Chinese"
+  },
+  {
+    "id": "5276120",
+    "itadId": "01a11922-1f6d-7086-b4ab-bd2b5279dfab",
+    "title": "1.76流派传奇",
+    "storeUrl": "https://store.steampowered.com/app/5276120/",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5276120/8215bb2d0652568ddb46e620fc18482b99970ba0/capsule_616x353.jpg?t=1795228766",
+    "movies": [
+      {
+        "id": 257426147,
+        "name": "流派传奇",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257426147/f34babdeb3328509d39adb9030618417e6518217/movie_600x337.jpg?t=1792205164",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5276120/175041834/b44969b3b89617208543d1a642a78f4a6247ff5c/1792204649/hls_264_master.m3u8?t=1792205164",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5276120/175041834/b44969b3b89617208543d1a642a78f4a6247ff5c/1792204649/dash_h264.mpd?t=1792205164"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "US": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "EU": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-"
+      }
+    },
+    "genres": [
+      "Action",
+      "Casual",
+      "Massively Multiplayer",
+      "RPG",
+      "Strategy",
+      "Free To Play"
+    ],
+    "tags": [
+      "RPG",
+      "Action RPG",
+      "Massively Multiplayer"
+    ],
+    "releaseDate": "2026-11-20",
+    "developers": [
+      "1.76流派传奇"
+    ],
+    "publishers": [
+      "1.76流派传奇"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "Simplified Chinese<strong>*</strong>, Traditional Chinese<strong>*</strong><br><strong>*</strong>languages with full audio support"
+  },
+  {
+    "id": "5345040",
+    "itadId": "01a11d7a-f472-7190-a8f0-2148fc16d63c",
+    "title": "Stick A Fork",
+    "storeUrl": "https://store.steampowered.com/app/5345040/",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5345040/4dc49db7c4850d0e4dabe3b171d813c6b02276e6/capsule_616x353.jpg?t=1795580677",
+    "movies": [
+      {
+        "id": 257453101,
+        "name": "en",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257453101/62f26a206ceef8ed2b7f2fc4af0ca87b0e490aab/movie_600x337.jpg?t=1791888479",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5345040/398294386/6d882adf5d9a1c1688048d06f6e46e082aeab17e/1791886085/hls_264_master.m3u8?t=1791888479",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5345040/398294386/6d882adf5d9a1c1688048d06f6e46e082aeab17e/1791886085/dash_h264.mpd?t=1791888479"
+      },
+      {
+        "id": 257454183,
+        "name": "asmr_en",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257454183/509401d60fe006274e09440ddd4b5d24ff9b13cd/movie_600x337.jpg?t=1791552171",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5345040/932288720/2d000f4b8e4c3d4289dbd29120c3639472489b76/1791551768/hls_264_master.m3u8?t=1791552171",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5345040/932288720/2d000f4b8e4c3d4289dbd29120c3639472489b76/1791551768/dash_h264.mpd?t=1791552171"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 491,
+        "regular": 655,
+        "cut": 25,
+        "storeLow": 491
+      },
+      "US": {
+        "price": 3.74,
+        "regular": 4.99,
+        "cut": 25,
+        "storeLow": 3.74
+      },
+      "EU": {
+        "price": 3.89,
+        "regular": 5.19,
+        "cut": 25,
+        "storeLow": 3.89
+      }
+    },
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "tags": [
+      "incremental",
+      "Destruction",
+      "Physics"
+    ],
+    "releaseDate": "2026-10-28",
+    "developers": [
+      "Flowdot"
+    ],
+    "publishers": [
+      "Flowdot"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": true,
+      "linux": false
+    },
+    "supportedLanguages": "English, Korean, French, Italian, German, Spanish - Spain, Czech, Danish, Dutch, Finnish, Japanese, Norwegian, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Traditional Chinese, Turkish, Ukrainian"
+  }
+]
