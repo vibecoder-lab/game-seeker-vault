@@ -1,0 +1,193 @@
+[
+  {
+    "id": "3463440",
+    "itadId": "01a1b2fb-fdf5-726e-ab1b-8867132bce65",
+    "title": "GridController",
+    "storeUrl": "https://store.steampowered.com/app/3463440/",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3463440/a6d72ed43ae466ef8cf96e3fdfffd6f82fa3e0c0/capsule_616x353.jpg?t=1798044538",
+    "movies": [
+      {
+        "id": 257488549,
+        "name": "Gameplay Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257488549/1b5f068ebbc5160a31f401dd6e4c55d0bb5beba5/movie_600x337.jpg?t=1795866975",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/3463440/256119549/00d80f80841b7b57e14292a19c1e16c01b208f4d/1795866431/hls_264_master.m3u8?t=1795866975",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3463440/256119549/00d80f80841b7b57e14292a19c1e16c01b208f4d/1795866431/dash_h264.mpd?t=1795866975"
+      },
+      {
+        "id": 257527106,
+        "name": "Gameplay Trailer Short",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257527106/288035577694bcc5dfbec1f4c67476a822568bbc/movie_600x337.jpg?t=1795866977",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/3463440/1813136141/e7f85b1293e146f40077fc860785490088ebe465/1795866310/hls_264_master.m3u8?t=1795866977",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3463440/1813136141/e7f85b1293e146f40077fc860785490088ebe465/1795866310/dash_h264.mpd?t=1795866977"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "US": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "EU": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-"
+      }
+    },
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Free To Play",
+      "Early Access"
+    ],
+    "tags": [
+      "Casual",
+      "Simulation",
+      "Job Simulator"
+    ],
+    "releaseDate": "2026-11-28",
+    "developers": [
+      "JakeyPrime"
+    ],
+    "publishers": [
+      "Team Hydra"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": true,
+      "linux": true
+    },
+    "supportedLanguages": "English"
+  },
+  {
+    "id": "5538640",
+    "itadId": "01a1af56-4733-737f-a2bd-66b2c982a884",
+    "title": "Doujin Shop Simulator",
+    "storeUrl": "https://store.steampowered.com/app/5538640/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538640/739af02ec5dd6ce17dabd167e270ca3011aaee60/header.jpg?t=1798009621",
+    "movies": [
+      {
+        "id": 257491147,
+        "name": "Doujin Shop Simulator Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257491147/a5da5fd3f1b3005dc6be265e297226310a4c279b/movie_600x337.jpg?t=1794607659",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5538640/539257616/0ed26d6173d88fd870d9dd44bd31148490aab797/1794607129/hls_264_master.m3u8?t=1794607659",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5538640/539257616/0ed26d6173d88fd870d9dd44bd31148490aab797/1794607129/dash_h264.mpd?t=1794607659"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 2250,
+        "regular": 2250,
+        "cut": 0,
+        "storeLow": 1800
+      },
+      "US": {
+        "price": 15.99,
+        "regular": 15.99,
+        "cut": 0,
+        "storeLow": 12.79
+      },
+      "EU": {
+        "price": 15.49,
+        "regular": 15.49,
+        "cut": 0,
+        "storeLow": 12.39
+      }
+    },
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "tags": [
+      "Sexual Content",
+      "Nudity",
+      "Simulation"
+    ],
+    "releaseDate": "2026-12-16",
+    "developers": [
+      "Yonekodo Works"
+    ],
+    "publishers": [
+      "Yonekodo Works"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English, French, Italian, German, Spanish - Spain, Indonesian, Japanese<strong>*</strong>, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese<br><strong>*</strong>languages with full audio support"
+  },
+  {
+    "id": "5535320",
+    "itadId": "01a1b822-61ba-7294-84c0-0659d0f4fbec",
+    "title": "Tidy Up Christmas Shop",
+    "storeUrl": "https://store.steampowered.com/app/5535320/",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535320/5ffd28366bd779ab6085414d7dc60e2e62e326ca/header_alt_assets_0.jpg?t=1796982090",
+    "movies": [
+      {
+        "id": 257498042,
+        "name": "GameplayTrailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257498042/c5eecd25392d4ba1ddf5e69f0e54003bcae14002/movie_600x337.jpg?t=1796945145",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5535320/389350110/a939bd4aaf2c41f5f1c268b0aeb3b6e4e43251e7/1796944422/hls_264_master.m3u8?t=1796945145",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5535320/389350110/a939bd4aaf2c41f5f1c268b0aeb3b6e4e43251e7/1796944422/dash_h264.mpd?t=1796945145"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 845,
+        "regular": 845,
+        "cut": 0,
+        "storeLow": 718
+      },
+      "US": {
+        "price": 5.99,
+        "regular": 5.99,
+        "cut": 0,
+        "storeLow": 5.09
+      },
+      "EU": {
+        "price": 5.79,
+        "regular": 5.79,
+        "cut": 0,
+        "storeLow": 4.92
+      }
+    },
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "tags": [
+      "Organizing",
+      "Casual",
+      "Simulation"
+    ],
+    "releaseDate": "2026-12-01",
+    "developers": [
+      "NOTTY"
+    ],
+    "publishers": [
+      "NOTTY"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English, French, German, Spanish - Spain, Simplified Chinese, Portuguese - Brazil, Japanese, Korean, Spanish - Latin America, Polish, Russian, Turkish, Ukrainian"
+  }
+]
