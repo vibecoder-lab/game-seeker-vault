@@ -1,0 +1,214 @@
+[
+  {
+    "id": "5079620",
+    "itadId": "01a0b54d-459e-7120-8c94-d6085962390a",
+    "title": "Potions Galore",
+    "storeUrl": "https://store.steampowered.com/app/5079620/",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5079620/fa6580af3c46e3a59e4f299570da482c72eb656a/capsule_616x353.jpg?t=1797532441",
+    "movies": [
+      {
+        "id": 257502221,
+        "name": "Release trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257502221/d6e9182e32ac1a853c43393c01ebdb0f11c06f2a/movie_600x337.jpg?t=1794411904",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5079620/1493846964/f347a00b7c3d5ebf3529116d381513c0e9b65c33/1794411322/hls_264_master.m3u8?t=1794411904",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5079620/1493846964/f347a00b7c3d5ebf3529116d381513c0e9b65c33/1794411322/dash_h264.mpd?t=1794411904"
+      },
+      {
+        "id": 257441358,
+        "name": "Demo Announcement",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257441358/60c1e5f46cbde7bfea17ebdc02d3a9a4dd8e135e/movie_600x337.jpg?t=1791551536",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5079620/1295316194/c8d5fdc97ac53fe1df277ff1565e147c899ad439/1790792840/hls_264_master.m3u8?t=1791551536",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5079620/1295316194/c8d5fdc97ac53fe1df277ff1565e147c899ad439/1790792840/dash_h264.mpd?t=1791551536"
+      },
+      {
+        "id": 257427700,
+        "name": "Reveal Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257427700/c15963666ccb4cb7b5b5fd7d239b14743c66b7a2/movie_600x337.jpg?t=1791551536",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5079620/227185479/5c85f24b22aa18fcb97eaecbda3aa5773019be90/1789665684/hls_264_master.m3u8?t=1791551536",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5079620/227185479/5c85f24b22aa18fcb97eaecbda3aa5773019be90/1789665684/dash_h264.mpd?t=1791551536"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 693,
+        "regular": 867,
+        "cut": 20,
+        "storeLow": 693
+      },
+      "US": {
+        "price": 4.92,
+        "regular": 6.15,
+        "cut": 20,
+        "storeLow": 4.92
+      },
+      "EU": {
+        "price": 4.92,
+        "regular": 6.15,
+        "cut": 20,
+        "storeLow": 4.92
+      }
+    },
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "tags": [
+      "Relaxing",
+      "Collectathon",
+      "Organizing"
+    ],
+    "releaseDate": "2026-11-11",
+    "developers": [
+      "Playmunch"
+    ],
+    "publishers": [
+      "Playmunch"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support"
+  },
+  {
+    "id": "5076320",
+    "itadId": "01a02039-4b8b-7169-b0d2-6729afe3da15",
+    "title": "Carpet Daddy",
+    "storeUrl": "https://store.steampowered.com/app/5076320/",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5076320/9dac24147afa12575098195c6507ff85980e0f9b/capsule_616x353.jpg?t=1797609459",
+    "movies": [
+      {
+        "id": 257461495,
+        "name": "Official Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257461495/211879327b7c4865308be87f0bdef3e58f305b12/movie_600x337.jpg?t=1796201106",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5076320/129296503/721b5e90a8d7d983f31a3339194c77b62b0d6c06/1796200697/hls_264_master.m3u8?t=1796201106",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5076320/129296503/721b5e90a8d7d983f31a3339194c77b62b0d6c06/1796200697/dash_h264.mpd?t=1796201106"
+      },
+      {
+        "id": 257538273,
+        "name": "Gameplay Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257538273/597e66beb6f6260e799e730579c5cc853318dd44/movie_600x337.jpg?t=1796416247",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5076320/2129033335/6458ecdf7eaf130860ba30b382ade903c6aca051/1796413881/hls_264_master.m3u8?t=1796416247",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5076320/2129033335/6458ecdf7eaf130860ba30b382ade903c6aca051/1796413881/dash_h264.mpd?t=1796416247"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 1400,
+        "regular": 1400,
+        "cut": 0,
+        "storeLow": 1260
+      },
+      "US": {
+        "price": 9.99,
+        "regular": 9.99,
+        "cut": 0,
+        "storeLow": 8.99
+      },
+      "EU": {
+        "price": 9.69,
+        "regular": 9.69,
+        "cut": 0,
+        "storeLow": 8.72
+      }
+    },
+    "genres": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "tags": [
+      "Cleaning",
+      "Job Simulator",
+      "Simulation"
+    ],
+    "releaseDate": "2026-12-11",
+    "developers": [
+      "Cheltenham Interactive LTD"
+    ],
+    "publishers": [
+      "Cheltenham Interactive LTD"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English"
+  },
+  {
+    "id": "5246960",
+    "itadId": "01a0a7ff-60bd-7354-a0ca-44ed6c48fe6d",
+    "title": "Journey to the West: Cloudborne Journal",
+    "storeUrl": "https://store.steampowered.com/app/5246960/",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5246960/a2f19d3ef9344359cd23a24ed73c33bfd98fd3fe/capsule_616x353.jpg?t=1794041724",
+    "movies": [
+      {
+        "id": 257459047,
+        "name": "PV",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257459047/1f56f1ece7a6be9650b4b6cf1f97c2d7ff91f7a2/movie_600x337.jpg?t=1791873578",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5246960/1901358146/cf04c08b3b13583340ab022733dc799e2107ea4f/1791872855/hls_264_master.m3u8?t=1791873578",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5246960/1901358146/cf04c08b3b13583340ab022733dc799e2107ea4f/1791872855/dash_h264.mpd?t=1791873578"
+      },
+      {
+        "id": 257475807,
+        "name": "游戏实机",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257475807/60e0dd7054c9c2bd72149c7952fe1117ea8fb044/movie_600x337.jpg?t=1792788019",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5246960/450071080/edb9b193fba3ca233ea74bb3da43ddd9a8462b79/1792787200/hls_264_master.m3u8?t=1792788019",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5246960/450071080/edb9b193fba3ca233ea74bb3da43ddd9a8462b79/1792787200/dash_h264.mpd?t=1792788019"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      },
+      "US": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-"
+      },
+      "EU": {
+        "price": 0,
+        "regular": 0,
+        "cut": 0,
+        "storeLow": "-",
+        "noItadData": true
+      }
+    },
+    "genres": [
+      "Adventure",
+      "Massively Multiplayer",
+      "RPG",
+      "Free To Play",
+      "Early Access"
+    ],
+    "tags": [
+      "Adventure",
+      "Mythology",
+      "RPG"
+    ],
+    "releaseDate": "2026-11-07",
+    "developers": [
+      " Laba Studio"
+    ],
+    "publishers": [
+      " Laba Studio"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "Simplified Chinese<strong>*</strong><br><strong>*</strong>languages with full audio support"
+  }
+]
