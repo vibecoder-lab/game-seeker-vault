@@ -1,0 +1,121 @@
+[
+  {
+    "id": "4994890",
+    "itadId": "01a059d6-8816-7128-a832-fd70f050fa78",
+    "title": "Become Blackhole",
+    "storeUrl": "https://store.steampowered.com/app/4994890/",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4994890/518806df753a83c4f9b0eeb07c1500151d8632aa/capsule_616x353.jpg?t=1798060970",
+    "movies": [
+      {
+        "id": 257428845,
+        "name": "Trailer 1 en",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257428845/caf77675d48e17c1b4e9b6d877ff36511e4d8d1f/movie_600x337.jpg?t=1793332729",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/4994890/1187583279/f4a1b0a82b29408ea5ab7d6ea084ad06d77bda93/1793322470/hls_264_master.m3u8?t=1793332729",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4994890/1187583279/f4a1b0a82b29408ea5ab7d6ea084ad06d77bda93/1793322470/dash_h264.mpd?t=1793332729"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 564,
+        "regular": 705,
+        "cut": 20,
+        "storeLow": 564
+      },
+      "US": {
+        "price": 3.99,
+        "regular": 4.99,
+        "cut": 20,
+        "storeLow": 3.99
+      },
+      "EU": {
+        "price": 3.91,
+        "regular": 4.89,
+        "cut": 20,
+        "storeLow": 3.91
+      }
+    },
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "tags": [
+      "incremental",
+      "Space",
+      "Casual"
+    ],
+    "releaseDate": "2026-11-11",
+    "developers": [
+      "PandaKoala Studio"
+    ],
+    "publishers": [
+      "PandaKoala Studio"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": true,
+      "linux": true
+    },
+    "supportedLanguages": "English, Simplified Chinese, French, Italian, German, Spanish - Spain, Ukrainian, Russian, Turkish, Japanese, Polish, Thai, Traditional Chinese, Portuguese - Brazil, Spanish - Latin America, Korean, Danish, Bulgarian, Hungarian, Indonesian, Greek, Norwegian, Czech, Swedish, Romanian, Finnish, Dutch, Portuguese - Portugal, Vietnamese, Arabic, Malay"
+  },
+  {
+    "id": "5005700",
+    "itadId": "01a05659-c881-7055-9d5d-431ace495f97",
+    "title": "MUV-LUV GIRLS GARDEN Mellow Days",
+    "storeUrl": "https://store.steampowered.com/app/5005700/",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5005700/12b8e5f737376a6a3a4f0549dfdc6b0c0131575f/capsule_616x353.jpg?t=1795772601",
+    "movies": [
+      {
+        "id": 257473809,
+        "name": "MUV-LUV GIRLS GARDEN Mellow Days - Official Trailer(EN)",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257473809/c8667c63052465118fb1f6501cabfb6f3aae3648/movie_600x337.jpg?t=1794480891",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5005700/1272039323/00e6523eee78800c1c5bf36d16466ee20e02128a/1793097466/hls_264_master.m3u8?t=1794480891",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5005700/1272039323/00e6523eee78800c1c5bf36d16466ee20e02128a/1793097466/dash_h264.mpd?t=1794480891"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 1800,
+        "regular": 1800,
+        "cut": 0,
+        "storeLow": 1620
+      },
+      "US": {
+        "price": 12.99,
+        "regular": 12.99,
+        "cut": 0,
+        "storeLow": 11.69
+      },
+      "EU": {
+        "price": 11.49,
+        "regular": 11.49,
+        "cut": 0,
+        "storeLow": 10.34
+      }
+    },
+    "genres": [
+      "Adventure",
+      "Casual"
+    ],
+    "tags": [
+      "Casual",
+      "Adventure",
+      "Visual Novel"
+    ],
+    "releaseDate": "2026-11-18",
+    "developers": [
+      "DESK GARDEN PROJECT"
+    ],
+    "publishers": [
+      "DESK GARDEN PROJECT",
+      "aNCHOR Inc."
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English, Simplified Chinese, Japanese<strong>*</strong>, Traditional Chinese<br><strong>*</strong>languages with full audio support"
+  }
+]
