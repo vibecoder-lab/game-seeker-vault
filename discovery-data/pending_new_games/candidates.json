@@ -1,0 +1,92 @@
+[
+  {
+    "id": "5558940",
+    "itadId": "01a1cba9-2a10-70de-8177-90917ec71dc4",
+    "title": "Blood Rails",
+    "storeUrl": "https://store.steampowered.com/app/5558940/",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5558940/292c12eff819937858cee3fb85d0448de226ab93/capsule_616x353.jpg?t=1798582250",
+    "movies": [
+      {
+        "id": 257601696,
+        "name": "Official Opening Cinematic",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257601696/1dff9cd4da46b63ecab189ada3bbd615fabc559f/movie_600x337.jpg?t=1798582247",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5558940/1224181632/20448c283e18f2463f936d2497af0e4d084e5be3/1798581895/hls_264_master.m3u8?t=1798582247",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5558940/1224181632/20448c283e18f2463f936d2497af0e4d084e5be3/1798581895/dash_h264.mpd?t=1798582247"
+      },
+      {
+        "id": 257552026,
+        "name": "Official Gameplay Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257552026/1914db46781c2a6a1a1b27a8092bdee39c381ad2/movie_600x337.jpg?t=1797090647",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5558940/353863262/25c0125681b78f2a67206e1bbeddee19db6e3771/1797049185/hls_264_master.m3u8?t=1797090647",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5558940/353863262/25c0125681b78f2a67206e1bbeddee19db6e3771/1797049185/dash_h264.mpd?t=1797090647"
+      },
+      {
+        "id": 257540919,
+        "name": "Official Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257540919/98fa003ca134fc6236325cd04de19954c2ec349a/movie_600x337.jpg?t=1796583255",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5558940/807104162/42f60024a6b10d48af22d6b7663b8e8bddf76a17/1796579124/hls_264_master.m3u8?t=1796583255",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5558940/807104162/42f60024a6b10d48af22d6b7663b8e8bddf76a17/1796579124/dash_h264.mpd?t=1796583255"
+      },
+      {
+        "id": 257508680,
+        "name": "Official Demo Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257508680/fb17a3f8d40a2dab7532839624e708c7df439ee2/movie_600x337.jpg?t=1794836797",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5558940/1927393721/9a3b20bc6973f9db5411635bebac1208f7303692/1794834924/hls_264_master.m3u8?t=1794836797",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5558940/1927393721/9a3b20bc6973f9db5411635bebac1208f7303692/1794834924/dash_h264.mpd?t=1794836797"
+      },
+      {
+        "id": 257499767,
+        "name": "Gameplay - Early Access",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257499767/835113685fc45a83f06ab271b266fc9ee842de48/movie_600x337.jpg?t=1794417265",
+        "webm": "https://video.akamai.steamstatic.com/store_trailers/5558940/1466093169/c5f02a830c917e326f129b3a0e20f82440bfb259/1794280730/hls_264_master.m3u8?t=1794417265",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5558940/1466093169/c5f02a830c917e326f129b3a0e20f82440bfb259/1794280730/dash_h264.mpd?t=1794417265"
+      }
+    ],
+    "reviewScore": "Very Positive",
+    "deal": {
+      "JP": {
+        "price": 1850,
+        "regular": 1850,
+        "cut": 0,
+        "storeLow": 1480
+      },
+      "US": {
+        "price": 12.99,
+        "regular": 12.99,
+        "cut": 0,
+        "storeLow": 10.39
+      },
+      "EU": {
+        "price": 12.49,
+        "regular": 12.49,
+        "cut": 0,
+        "storeLow": 9.99
+      }
+    },
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Strategy",
+      "Early Access"
+    ],
+    "tags": [
+      "Adventure",
+      "Survival",
+      "Strategy"
+    ],
+    "releaseDate": "2026-12-17",
+    "developers": [
+      "PlayerNexus"
+    ],
+    "publishers": [
+      "PlayerNexus"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "supportedLanguages": "English, French, Italian, German, Spanish - Spain, Simplified Chinese, Traditional Chinese, Korean, Spanish - Latin America, Japanese, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Turkish"
+  }
+]
